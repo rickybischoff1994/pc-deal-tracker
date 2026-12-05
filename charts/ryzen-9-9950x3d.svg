@@ -23,75 +23,74 @@
 <line x1="66" y1="62.0" x2="696" y2="62.0" stroke="#d0d7de"/>
 <text x="58" y="66.0" font-size="11" text-anchor="end" fill="#1f2328">$975</text>
 <line x1="685.5" y1="224" x2="685.5" y2="228" stroke="#1f2328"/>
-<text x="685.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">4 Dec</text>
+<text x="685.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">5 Dec</text>
 <line x1="580.5" y1="224" x2="580.5" y2="228" stroke="#1f2328"/>
-<text x="580.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">29 Nov</text>
+<text x="580.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">30 Nov</text>
 <line x1="475.5" y1="224" x2="475.5" y2="228" stroke="#1f2328"/>
-<text x="475.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">24 Nov</text>
+<text x="475.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">25 Nov</text>
 <line x1="370.5" y1="224" x2="370.5" y2="228" stroke="#1f2328"/>
-<text x="370.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">19 Nov</text>
+<text x="370.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">20 Nov</text>
 <line x1="265.5" y1="224" x2="265.5" y2="228" stroke="#1f2328"/>
-<text x="265.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">14 Nov</text>
+<text x="265.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">15 Nov</text>
 <line x1="160.5" y1="224" x2="160.5" y2="228" stroke="#1f2328"/>
-<text x="160.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">9 Nov</text>
+<text x="160.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">10 Nov</text>
 <line x1="66" y1="224" x2="696" y2="224" stroke="#1f2328"/>
 <line x1="66" y1="62" x2="66" y2="224" stroke="#1f2328"/>
 <line x1="66" y1="144.1" x2="696" y2="144.1" stroke="#cf222e" stroke-width="1.5" stroke-dasharray="6 4"/>
 <text x="72" y="139.1" font-size="11" font-weight="700" text-anchor="start" fill="#cf222e" stroke="#ffffff" stroke-width="3" paint-order="stroke">Target $899</text>
-<polyline points="73.3,143.0 84.0,143.0 94.4,143.0 105.0,143.0 115.2,100.9 125.8,100.9 136.2,100.9 146.8,100.9 157.2,100.9 167.9,100.9 178.3,100.9 189.0,100.9 199.3,100.9 210.0,100.9 220.4,100.9 231.0,100.9 241.3,100.9 252.0,100.9 262.3,100.9 272.8,100.9 283.2,100.9 293.8,100.9 304.2,100.9 315.4,100.9 325.4,100.9 336.0,100.9 346.4,100.9 357.0,100.9 367.4,100.9 378.0,100.9 388.4,100.9 399.0,100.9 409.4,100.9 419.9,100.9 430.2,101.1 440.9,101.1 454.5,101.1 471.7,101.1 491.5,101.1 498.7,101.1 511.9,101.1 519.0,110.6 532.6,110.6 540.0,110.6 553.5,110.6 560.8,110.6 573.3,110.6 581.0,110.6 594.7,110.6 602.3,110.6 619.8,110.6 648.1,110.6 673.2,110.6 693.2,110.6" fill="none" stroke="#0969da" stroke-width="2"/>
-<circle cx="73.3" cy="143.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-05 08:24: $900 at CCPU Computers</title></circle>
-<circle cx="84.0" cy="143.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-05 20:37: $900 at CCPU Computers</title></circle>
-<circle cx="94.4" cy="143.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-06 08:25: $900 at CCPU Computers</title></circle>
-<circle cx="105.0" cy="143.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-06 20:37: $900 at CCPU Computers</title></circle>
-<circle cx="115.2" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-07 08:17: $939 at PC Case Gear</title></circle>
-<circle cx="125.8" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-07 20:20: $939 at PC Case Gear</title></circle>
-<circle cx="136.2" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-08 08:13: $939 at PC Case Gear</title></circle>
-<circle cx="146.8" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-08 20:20: $939 at PC Case Gear</title></circle>
-<circle cx="157.2" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-09 08:13: $939 at PC Case Gear</title></circle>
-<circle cx="167.9" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-09 20:26: $939 at PC Case Gear</title></circle>
-<circle cx="178.3" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-10 08:22: $939 at PC Case Gear</title></circle>
-<circle cx="189.0" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-10 20:31: $939 at PC Case Gear</title></circle>
-<circle cx="199.3" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-11 08:18: $939 at PC Case Gear</title></circle>
-<circle cx="210.0" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-11 20:35: $939 at PC Case Gear</title></circle>
-<circle cx="220.4" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-12 08:30: $939 at PC Case Gear</title></circle>
-<circle cx="231.0" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-12 20:36: $939 at PC Case Gear</title></circle>
-<circle cx="241.3" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-13 08:23: $939 at PC Case Gear</title></circle>
-<circle cx="252.0" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-13 20:35: $939 at PC Case Gear</title></circle>
-<circle cx="262.3" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-14 08:22: $939 at PC Case Gear</title></circle>
-<circle cx="272.8" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-14 20:20: $939 at PC Case Gear</title></circle>
-<circle cx="283.2" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-15 08:13: $939 at PC Case Gear</title></circle>
-<circle cx="293.8" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-15 20:22: $939 at PC Case Gear</title></circle>
-<circle cx="304.2" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-16 08:14: $939 at PC Case Gear</title></circle>
-<circle cx="315.4" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-16 20:59: $939 at PC Case Gear</title></circle>
-<circle cx="325.4" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-17 08:25: $939 at PC Case Gear</title></circle>
-<circle cx="336.0" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-17 20:36: $939 at PC Case Gear</title></circle>
-<circle cx="346.4" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-18 08:29: $939 at PC Case Gear</title></circle>
-<circle cx="357.0" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-18 20:34: $939 at PC Case Gear</title></circle>
-<circle cx="367.4" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-19 08:27: $939 at PC Case Gear</title></circle>
-<circle cx="378.0" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-19 20:31: $939 at PC Case Gear</title></circle>
-<circle cx="388.4" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-20 08:26: $939 at PC Case Gear</title></circle>
-<circle cx="399.0" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-20 20:34: $939 at PC Case Gear</title></circle>
-<circle cx="409.4" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-21 08:24: $939 at PC Case Gear</title></circle>
-<circle cx="419.9" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-21 20:26: $939 at PC Case Gear</title></circle>
-<circle cx="430.2" cy="101.1" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-22 08:17: $938.77 at JW Computers</title></circle>
-<circle cx="440.9" cy="101.1" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-22 20:25: $938.77 at JW Computers</title></circle>
-<circle cx="454.5" cy="101.1" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-23 11:57: $938.77 at JW Computers</title></circle>
-<circle cx="471.7" cy="101.1" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-24 07:39: $938.77 at JW Computers</title></circle>
-<circle cx="491.5" cy="101.1" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-25 06:19: $938.77 at JW Computers</title></circle>
-<circle cx="498.7" cy="101.1" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-25 14:33: $938.77 at JW Computers</title></circle>
-<circle cx="511.9" cy="101.1" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-26 05:33: $938.77 at JW Computers</title></circle>
-<circle cx="519.0" cy="110.6" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-26 13:45: $930 at CCPU Computers</title></circle>
-<circle cx="532.6" cy="110.6" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-27 05:15: $930 at CCPU Computers</title></circle>
-<circle cx="540.0" cy="110.6" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-27 13:45: $930 at CCPU Computers</title></circle>
-<circle cx="553.5" cy="110.6" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-28 05:09: $930 at CCPU Computers</title></circle>
-<circle cx="560.8" cy="110.6" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-28 13:30: $930 at CCPU Computers</title></circle>
-<circle cx="573.3" cy="110.6" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-29 03:47: $930 at CCPU Computers</title></circle>
-<circle cx="581.0" cy="110.6" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-29 12:36: $930 at CCPU Computers</title></circle>
-<circle cx="594.7" cy="110.6" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-30 04:15: $930 at CCPU Computers</title></circle>
-<circle cx="602.3" cy="110.6" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-30 12:55: $930 at CCPU Computers</title></circle>
-<circle cx="619.8" cy="110.6" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-01 08:52: $930 at CCPU Computers</title></circle>
-<circle cx="648.1" cy="110.6" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-02 17:14: $930 at CCPU Computers</title></circle>
-<circle cx="673.2" cy="110.6" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-03 22:00: $930 at CCPU Computers</title></circle>
-<circle cx="693.2" cy="110.6" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-04 20:48: $930 at CCPU Computers</title></circle>
-<path d="M559.5 161.4 l6 6 l-6 6 l-6 -6 z" fill="#c2410c" stroke="#ffffff" stroke-width="1"><title>OzBargain 2026-11-28: $877.39 - AMD Ryzen 9 9950x3d Box $877.39 Delivered @ Amazon AU via Amazon UK (expired)</title></path>
+<polyline points="73.4,143.0 84.0,143.0 94.2,100.9 104.8,100.9 115.2,100.9 125.8,100.9 136.2,100.9 146.9,100.9 157.3,100.9 168.0,100.9 178.3,100.9 189.0,100.9 199.4,100.9 210.0,100.9 220.3,100.9 231.0,100.9 241.3,100.9 251.8,100.9 262.2,100.9 272.8,100.9 283.2,100.9 294.4,100.9 304.4,100.9 315.0,100.9 325.4,100.9 336.0,100.9 346.4,100.9 357.0,100.9 367.4,100.9 378.0,100.9 388.4,100.9 398.9,100.9 409.2,101.1 419.9,101.1 433.5,101.1 450.7,101.1 470.5,101.1 477.7,101.1 490.9,101.1 498.0,110.6 511.6,110.6 519.0,110.6 532.5,110.6 539.8,110.6 552.3,110.6 560.0,110.6 573.7,110.6 581.3,110.6 598.8,110.6 627.1,110.6 652.2,110.6 672.2,110.6 686.4,110.6" fill="none" stroke="#0969da" stroke-width="2"/>
+<circle cx="73.4" cy="143.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-06 08:25: $900 at CCPU Computers</title></circle>
+<circle cx="84.0" cy="143.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-06 20:37: $900 at CCPU Computers</title></circle>
+<circle cx="94.2" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-07 08:17: $939 at PC Case Gear</title></circle>
+<circle cx="104.8" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-07 20:20: $939 at PC Case Gear</title></circle>
+<circle cx="115.2" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-08 08:13: $939 at PC Case Gear</title></circle>
+<circle cx="125.8" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-08 20:20: $939 at PC Case Gear</title></circle>
+<circle cx="136.2" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-09 08:13: $939 at PC Case Gear</title></circle>
+<circle cx="146.9" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-09 20:26: $939 at PC Case Gear</title></circle>
+<circle cx="157.3" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-10 08:22: $939 at PC Case Gear</title></circle>
+<circle cx="168.0" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-10 20:31: $939 at PC Case Gear</title></circle>
+<circle cx="178.3" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-11 08:18: $939 at PC Case Gear</title></circle>
+<circle cx="189.0" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-11 20:35: $939 at PC Case Gear</title></circle>
+<circle cx="199.4" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-12 08:30: $939 at PC Case Gear</title></circle>
+<circle cx="210.0" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-12 20:36: $939 at PC Case Gear</title></circle>
+<circle cx="220.3" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-13 08:23: $939 at PC Case Gear</title></circle>
+<circle cx="231.0" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-13 20:35: $939 at PC Case Gear</title></circle>
+<circle cx="241.3" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-14 08:22: $939 at PC Case Gear</title></circle>
+<circle cx="251.8" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-14 20:20: $939 at PC Case Gear</title></circle>
+<circle cx="262.2" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-15 08:13: $939 at PC Case Gear</title></circle>
+<circle cx="272.8" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-15 20:22: $939 at PC Case Gear</title></circle>
+<circle cx="283.2" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-16 08:14: $939 at PC Case Gear</title></circle>
+<circle cx="294.4" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-16 20:59: $939 at PC Case Gear</title></circle>
+<circle cx="304.4" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-17 08:25: $939 at PC Case Gear</title></circle>
+<circle cx="315.0" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-17 20:36: $939 at PC Case Gear</title></circle>
+<circle cx="325.4" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-18 08:29: $939 at PC Case Gear</title></circle>
+<circle cx="336.0" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-18 20:34: $939 at PC Case Gear</title></circle>
+<circle cx="346.4" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-19 08:27: $939 at PC Case Gear</title></circle>
+<circle cx="357.0" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-19 20:31: $939 at PC Case Gear</title></circle>
+<circle cx="367.4" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-20 08:26: $939 at PC Case Gear</title></circle>
+<circle cx="378.0" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-20 20:34: $939 at PC Case Gear</title></circle>
+<circle cx="388.4" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-21 08:24: $939 at PC Case Gear</title></circle>
+<circle cx="398.9" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-21 20:26: $939 at PC Case Gear</title></circle>
+<circle cx="409.2" cy="101.1" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-22 08:17: $938.77 at JW Computers</title></circle>
+<circle cx="419.9" cy="101.1" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-22 20:25: $938.77 at JW Computers</title></circle>
+<circle cx="433.5" cy="101.1" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-23 11:57: $938.77 at JW Computers</title></circle>
+<circle cx="450.7" cy="101.1" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-24 07:39: $938.77 at JW Computers</title></circle>
+<circle cx="470.5" cy="101.1" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-25 06:19: $938.77 at JW Computers</title></circle>
+<circle cx="477.7" cy="101.1" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-25 14:33: $938.77 at JW Computers</title></circle>
+<circle cx="490.9" cy="101.1" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-26 05:33: $938.77 at JW Computers</title></circle>
+<circle cx="498.0" cy="110.6" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-26 13:45: $930 at CCPU Computers</title></circle>
+<circle cx="511.6" cy="110.6" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-27 05:15: $930 at CCPU Computers</title></circle>
+<circle cx="519.0" cy="110.6" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-27 13:45: $930 at CCPU Computers</title></circle>
+<circle cx="532.5" cy="110.6" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-28 05:09: $930 at CCPU Computers</title></circle>
+<circle cx="539.8" cy="110.6" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-28 13:30: $930 at CCPU Computers</title></circle>
+<circle cx="552.3" cy="110.6" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-29 03:47: $930 at CCPU Computers</title></circle>
+<circle cx="560.0" cy="110.6" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-29 12:36: $930 at CCPU Computers</title></circle>
+<circle cx="573.7" cy="110.6" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-30 04:15: $930 at CCPU Computers</title></circle>
+<circle cx="581.3" cy="110.6" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-30 12:55: $930 at CCPU Computers</title></circle>
+<circle cx="598.8" cy="110.6" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-01 08:52: $930 at CCPU Computers</title></circle>
+<circle cx="627.1" cy="110.6" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-02 17:14: $930 at CCPU Computers</title></circle>
+<circle cx="652.2" cy="110.6" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-03 22:00: $930 at CCPU Computers</title></circle>
+<circle cx="672.2" cy="110.6" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-04 20:48: $930 at CCPU Computers</title></circle>
+<circle cx="686.4" cy="110.6" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-05 13:02: $930 at CCPU Computers</title></circle>
+<path d="M538.5 161.4 l6 6 l-6 6 l-6 -6 z" fill="#c2410c" stroke="#ffffff" stroke-width="1"><title>OzBargain 2026-11-28: $877.39 - AMD Ryzen 9 9950x3d Box $877.39 Delivered @ Amazon AU via Amazon UK (expired)</title></path>
 </svg>
