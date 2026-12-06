@@ -34,7 +34,7 @@
 <line x1="66" y1="62" x2="66" y2="224" stroke="#1f2328"/>
 <line x1="66" y1="183.9" x2="696" y2="183.9" stroke="#cf222e" stroke-width="1.5" stroke-dasharray="6 4"/>
 <text x="72" y="178.9" font-size="11" font-weight="700" text-anchor="start" fill="#cf222e" stroke="#ffffff" stroke-width="3" paint-order="stroke">Target $1,099</text>
-<polyline points="73.2,123.2 83.8,123.2 94.2,123.2 104.8,123.2 115.2,123.2 125.9,123.2 136.3,123.2 147.0,123.2 157.3,118.7 168.0,118.7 178.4,118.7 189.0,118.7 199.3,118.7 210.0,118.7 220.3,102.9 230.8,102.9 241.2,102.9 251.8,102.9 262.2,102.9 273.4,102.9 283.4,102.9 294.0,102.9 304.4,102.9 315.0,102.9 325.4,102.9 336.0,102.9 346.4,102.9 357.0,102.9 367.4,102.9 377.9,102.9 388.2,102.9 398.9,102.9 412.5,102.9 429.7,102.9 449.5,102.9 456.7,102.9 469.9,102.9 477.0,102.9 490.6,102.9 498.0,102.9 511.5,102.9 518.8,102.9 531.3,102.9 539.0,102.9 552.7,102.9 560.3,102.9 577.8,132.1 606.1,132.1 631.2,132.1 651.2,86.3 665.4,86.3 678.8,86.3" fill="none" stroke="#0969da" stroke-width="2"/>
+<polyline points="73.2,123.2 83.8,123.2 94.2,123.2 104.8,123.2 115.2,123.2 125.9,123.2 136.3,123.2 147.0,123.2 157.3,118.7 168.0,118.7 178.4,118.7 189.0,118.7 199.3,118.7 210.0,118.7 220.3,102.9 230.8,102.9 241.2,102.9 251.8,102.9 262.2,102.9 273.4,102.9 283.4,102.9 294.0,102.9 304.4,102.9 315.0,102.9 325.4,102.9 336.0,102.9 346.4,102.9 357.0,102.9 367.4,102.9 377.9,102.9 388.2,102.9 398.9,102.9 412.5,102.9 429.7,102.9 449.5,102.9 456.7,102.9 469.9,102.9 477.0,102.9 490.6,102.9 498.0,102.9 511.5,102.9 518.8,102.9 531.3,102.9 539.0,102.9 552.7,102.9 560.3,102.9 577.8,132.1 606.1,132.1 631.2,132.1 651.2,86.3 665.4,86.3 678.8,86.3 686.1,86.3" fill="none" stroke="#0969da" stroke-width="2"/>
 <circle cx="73.2" cy="123.2" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-07 08:17: $1,249 at Mwave Australia</title></circle>
 <circle cx="83.8" cy="123.2" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-07 20:20: $1,249 at Mwave Australia</title></circle>
 <circle cx="94.2" cy="123.2" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-08 08:13: $1,249 at Mwave Australia</title></circle>
@@ -87,5 +87,6 @@
 <circle cx="651.2" cy="86.3" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-04 20:48: $1,340 at CCPU Computers</title></circle>
 <circle cx="665.4" cy="86.3" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-05 13:02: $1,340 at CCPU Computers</title></circle>
 <circle cx="678.8" cy="86.3" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-06 04:23: $1,340 at CCPU Computers</title></circle>
+<circle cx="686.1" cy="86.3" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-06 12:42: $1,340 at CCPU Computers</title></circle>
 <path d="M412.5 76.7 l6 6 l-6 6 l-6 -6 z" fill="#c2410c" stroke="#ffffff" stroke-width="1"><title>OzBargain 2026-11-23: $1,349 - ASRock Radeon RX 9070 XT Taichi 16GB OC Video Card $1349 + Delivery ($0 to Metro/ C&amp;C) @ Scorptec (expired)</title></path>
 </svg>
