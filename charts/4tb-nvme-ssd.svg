@@ -21,76 +21,75 @@
 <line x1="66" y1="62.0" x2="696" y2="62.0" stroke="#d0d7de"/>
 <text x="58" y="66.0" font-size="11" text-anchor="end" fill="#1f2328">$800</text>
 <line x1="685.5" y1="224" x2="685.5" y2="228" stroke="#1f2328"/>
-<text x="685.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">8 Dec</text>
+<text x="685.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">9 Dec</text>
 <line x1="580.5" y1="224" x2="580.5" y2="228" stroke="#1f2328"/>
-<text x="580.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">3 Dec</text>
+<text x="580.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">4 Dec</text>
 <line x1="475.5" y1="224" x2="475.5" y2="228" stroke="#1f2328"/>
-<text x="475.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">28 Nov</text>
+<text x="475.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">29 Nov</text>
 <line x1="370.5" y1="224" x2="370.5" y2="228" stroke="#1f2328"/>
-<text x="370.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">23 Nov</text>
+<text x="370.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">24 Nov</text>
 <line x1="265.5" y1="224" x2="265.5" y2="228" stroke="#1f2328"/>
-<text x="265.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">18 Nov</text>
+<text x="265.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">19 Nov</text>
 <line x1="160.5" y1="224" x2="160.5" y2="228" stroke="#1f2328"/>
-<text x="160.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">13 Nov</text>
+<text x="160.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">14 Nov</text>
 <line x1="66" y1="224" x2="696" y2="224" stroke="#1f2328"/>
 <line x1="66" y1="62" x2="66" y2="224" stroke="#1f2328"/>
 <line x1="66" y1="182.2" x2="696" y2="182.2" stroke="#cf222e" stroke-width="1.5" stroke-dasharray="6 4"/>
 <text x="72" y="177.2" font-size="11" font-weight="700" text-anchor="start" fill="#cf222e" stroke="#ffffff" stroke-width="3" paint-order="stroke">Target $429</text>
-<polyline points="73.2,175.7 83.9,175.7 94.3,175.7 105.0,175.7 115.3,175.7 126.0,175.7 136.4,175.7 147.0,175.7 157.3,175.7 168.0,175.7 178.3,175.7 188.8,175.7 199.2,175.7 209.8,175.7 220.2,175.7 231.4,175.7 241.4,175.7 252.0,175.7 262.4,175.7 273.0,175.7 283.4,175.7 294.0,175.7 304.4,175.7 315.0,175.7 325.4,175.7 335.9,175.7 346.2,175.7 356.9,175.7 370.5,175.7 387.7,175.7 407.5,175.7 414.7,175.7 427.9,175.7 435.0,175.7 448.6,175.7 456.0,175.7 469.5,175.7 476.8,175.7 489.3,175.7 497.0,175.7 510.7,175.7 518.3,175.7 535.8,175.7 564.1,175.7 589.2,175.7 609.2,175.7 623.4,175.7 636.8,175.7 644.1,175.7 657.7,175.7 665.3,175.7 683.1,175.7" fill="none" stroke="#0969da" stroke-width="2"/>
-<circle cx="73.2" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-09 08:13: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="83.9" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-09 20:26: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="94.3" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-10 08:22: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="105.0" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-10 20:31: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="115.3" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-11 08:18: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="126.0" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-11 20:35: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="136.4" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-12 08:30: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="147.0" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-12 20:36: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="157.3" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-13 08:23: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="168.0" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-13 20:35: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="178.3" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-14 08:22: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="188.8" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-14 20:20: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="199.2" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-15 08:13: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="209.8" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-15 20:22: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="220.2" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-16 08:14: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="231.4" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-16 20:59: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="241.4" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-17 08:25: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="252.0" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-17 20:36: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="262.4" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-18 08:29: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="273.0" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-18 20:34: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="283.4" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-19 08:27: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="294.0" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-19 20:31: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="304.4" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-20 08:26: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="315.0" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-20 20:34: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="325.4" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-21 08:24: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="335.9" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-21 20:26: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="346.2" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-22 08:17: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="356.9" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-22 20:25: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="370.5" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-23 11:57: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="387.7" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-24 07:39: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="407.5" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-25 06:19: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="414.7" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-25 14:33: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="427.9" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-26 05:33: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="435.0" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-26 13:45: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="448.6" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-27 05:15: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="456.0" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-27 13:45: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="469.5" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-28 05:09: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="476.8" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-28 13:30: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="489.3" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-29 03:47: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="497.0" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-29 12:36: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="510.7" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-30 04:15: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="518.3" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-30 12:55: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="535.8" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-01 08:52: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="564.1" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-02 17:14: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="589.2" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-03 22:00: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="609.2" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-04 20:48: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="623.4" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-05 13:02: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="636.8" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-06 04:23: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="644.1" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-06 12:42: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="657.7" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-07 04:12: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="665.3" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-07 12:52: $449 at Computer &amp; Parts Land</title></circle>
-<circle cx="683.1" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-08 09:14: $449 at Computer &amp; Parts Land</title></circle>
-<path d="M307.5 80.3 l6 6 l-6 6 l-6 -6 z" fill="#c2410c" stroke="#ffffff" stroke-width="1"><title>OzBargain 2026-11-20: $725 - Lexar NM790 4TB PCIe 4.0 NVMe M.2 2280 SSD $725 Delivered (SMS Coupon Code Required) @ Mwave (expired)</title></path>
-<path d="M370.5 141.1 l6 6 l-6 6 l-6 -6 z" fill="#c2410c" stroke="#ffffff" stroke-width="1"><title>OzBargain 2026-11-23: $537.47 - Micron Crucial P3 4TB M.2 PCIe 3.0 3D Nand NVMe SSD $537.47 Delivered @ Amazon US via AU (expired)</title></path>
-<path d="M496.5 106.9 l6 6 l-6 6 l-6 -6 z" fill="#c2410c" stroke="#ffffff" stroke-width="1"><title>OzBargain 2026-11-29: $642.89 - Samsung 990 EVO Plus 4TB PCIe Gen 4 M.2 NVMe SSD $642.89 Delivered @ Amazon UK via AU (expired)</title></path>
-<path d="M664.5 136.4 l6 6 l-6 6 l-6 -6 z" fill="#c2410c" stroke="#ffffff" stroke-width="1"><title>OzBargain 2026-12-07: $551.99 - Fanxiang 4TB M.2 NVMe PCIe 4.0 SSD $551.99 Delivered @ Fanxiang-Official-Store via eBay</title></path>
+<polyline points="73.3,175.7 84.0,175.7 94.3,175.7 105.0,175.7 115.4,175.7 126.0,175.7 136.3,175.7 147.0,175.7 157.3,175.7 167.8,175.7 178.2,175.7 188.8,175.7 199.2,175.7 210.4,175.7 220.4,175.7 231.0,175.7 241.4,175.7 252.0,175.7 262.4,175.7 273.0,175.7 283.4,175.7 294.0,175.7 304.4,175.7 314.9,175.7 325.2,175.7 335.9,175.7 349.5,175.7 366.7,175.7 386.5,175.7 393.7,175.7 406.9,175.7 414.0,175.7 427.6,175.7 435.0,175.7 448.5,175.7 455.8,175.7 468.3,175.7 476.0,175.7 489.7,175.7 497.3,175.7 514.8,175.7 543.1,175.7 568.2,175.7 588.2,175.7 602.4,175.7 615.8,175.7 623.1,175.7 636.7,175.7 644.3,175.7 662.1,175.7 681.6,175.7" fill="none" stroke="#0969da" stroke-width="2"/>
+<circle cx="73.3" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-10 08:22: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="84.0" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-10 20:31: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="94.3" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-11 08:18: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="105.0" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-11 20:35: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="115.4" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-12 08:30: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="126.0" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-12 20:36: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="136.3" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-13 08:23: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="147.0" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-13 20:35: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="157.3" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-14 08:22: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="167.8" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-14 20:20: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="178.2" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-15 08:13: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="188.8" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-15 20:22: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="199.2" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-16 08:14: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="210.4" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-16 20:59: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="220.4" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-17 08:25: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="231.0" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-17 20:36: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="241.4" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-18 08:29: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="252.0" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-18 20:34: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="262.4" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-19 08:27: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="273.0" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-19 20:31: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="283.4" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-20 08:26: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="294.0" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-20 20:34: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="304.4" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-21 08:24: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="314.9" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-21 20:26: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="325.2" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-22 08:17: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="335.9" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-22 20:25: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="349.5" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-23 11:57: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="366.7" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-24 07:39: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="386.5" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-25 06:19: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="393.7" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-25 14:33: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="406.9" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-26 05:33: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="414.0" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-26 13:45: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="427.6" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-27 05:15: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="435.0" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-27 13:45: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="448.5" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-28 05:09: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="455.8" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-28 13:30: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="468.3" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-29 03:47: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="476.0" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-29 12:36: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="489.7" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-30 04:15: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="497.3" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-30 12:55: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="514.8" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-01 08:52: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="543.1" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-02 17:14: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="568.2" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-03 22:00: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="588.2" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-04 20:48: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="602.4" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-05 13:02: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="615.8" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-06 04:23: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="623.1" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-06 12:42: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="636.7" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-07 04:12: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="644.3" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-07 12:52: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="662.1" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-08 09:14: $449 at Computer &amp; Parts Land</title></circle>
+<circle cx="681.6" cy="175.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-09 07:32: $449 at Computer &amp; Parts Land</title></circle>
+<path d="M286.5 80.3 l6 6 l-6 6 l-6 -6 z" fill="#c2410c" stroke="#ffffff" stroke-width="1"><title>OzBargain 2026-11-20: $725 - Lexar NM790 4TB PCIe 4.0 NVMe M.2 2280 SSD $725 Delivered (SMS Coupon Code Required) @ Mwave (expired)</title></path>
+<path d="M349.5 141.1 l6 6 l-6 6 l-6 -6 z" fill="#c2410c" stroke="#ffffff" stroke-width="1"><title>OzBargain 2026-11-23: $537.47 - Micron Crucial P3 4TB M.2 PCIe 3.0 3D Nand NVMe SSD $537.47 Delivered @ Amazon US via AU (expired)</title></path>
+<path d="M475.5 106.9 l6 6 l-6 6 l-6 -6 z" fill="#c2410c" stroke="#ffffff" stroke-width="1"><title>OzBargain 2026-11-29: $642.89 - Samsung 990 EVO Plus 4TB PCIe Gen 4 M.2 NVMe SSD $642.89 Delivered @ Amazon UK via AU (expired)</title></path>
+<path d="M643.5 136.4 l6 6 l-6 6 l-6 -6 z" fill="#c2410c" stroke="#ffffff" stroke-width="1"><title>OzBargain 2026-12-07: $551.99 - Fanxiang 4TB M.2 NVMe PCIe 4.0 SSD $551.99 Delivered @ Fanxiang-Official-Store via eBay</title></path>
 </svg>
