@@ -38,7 +38,7 @@
 <line x1="66" y1="62" x2="66" y2="224" stroke="#1f2328"/>
 <line x1="66" y1="197.3" x2="696" y2="197.3" stroke="#cf222e" stroke-width="1.5" stroke-dasharray="6 4"/>
 <text x="72" y="192.3" font-size="11" font-weight="700" text-anchor="start" fill="#cf222e" stroke="#ffffff" stroke-width="3" paint-order="stroke">Target $1,199</text>
-<polyline points="73.3,89.3 84.0,89.3 94.3,89.3 105.0,89.3 115.4,89.3 126.0,89.3 136.3,89.3 147.0,89.3 157.3,89.3 167.8,89.3 178.2,89.3 188.8,89.3 199.2,89.3 210.4,89.3 220.4,89.3 231.0,89.3 241.4,89.3 252.0,89.3 262.4,89.3 273.0,89.3 283.4,89.3 294.0,89.3 304.4,89.3 314.9,89.3 325.2,89.3 335.9,89.3 349.5,89.3 366.7,89.3 386.5,89.3 393.7,89.3 406.9,89.3 414.0,89.3 427.6,89.3 435.0,89.3 448.5,89.3 455.8,89.3 468.3,89.3 476.0,89.3 489.7,89.3 497.3,89.3 514.8,89.3 543.1,89.3 568.2,89.3 588.2,89.3 602.4,89.3 615.8,89.3 623.1,89.3 636.7,89.3 644.3,89.3 662.1,89.3 681.6,89.3" fill="none" stroke="#0969da" stroke-width="2"/>
+<polyline points="73.3,89.3 84.0,89.3 94.3,89.3 105.0,89.3 115.4,89.3 126.0,89.3 136.3,89.3 147.0,89.3 157.3,89.3 167.8,89.3 178.2,89.3 188.8,89.3 199.2,89.3 210.4,89.3 220.4,89.3 231.0,89.3 241.4,89.3 252.0,89.3 262.4,89.3 273.0,89.3 283.4,89.3 294.0,89.3 304.4,89.3 314.9,89.3 325.2,89.3 335.9,89.3 349.5,89.3 366.7,89.3 386.5,89.3 393.7,89.3 406.9,89.3 414.0,89.3 427.6,89.3 435.0,89.3 448.5,89.3 455.8,89.3 468.3,89.3 476.0,89.3 489.7,89.3 497.3,89.3 514.8,89.3 543.1,89.3 568.2,89.3 588.2,89.3 602.4,89.3 615.8,89.3 623.1,89.3 636.7,89.3 644.3,89.3 662.1,89.3 681.6,89.3 689.1,89.3" fill="none" stroke="#0969da" stroke-width="2"/>
 <circle cx="73.3" cy="89.3" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-10 08:22: $1,599 at Scorptec</title></circle>
 <circle cx="84.0" cy="89.3" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-10 20:31: $1,599 at Scorptec</title></circle>
 <circle cx="94.3" cy="89.3" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-11 08:18: $1,599 at Scorptec</title></circle>
@@ -90,4 +90,5 @@
 <circle cx="644.3" cy="89.3" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-07 12:52: $1,599 at Scorptec</title></circle>
 <circle cx="662.1" cy="89.3" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-08 09:14: $1,599 at Scorptec</title></circle>
 <circle cx="681.6" cy="89.3" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-09 07:32: $1,599 at Scorptec</title></circle>
+<circle cx="689.1" cy="89.3" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-09 16:06: $1,599 at Scorptec</title></circle>
 </svg>
