@@ -23,73 +23,72 @@
 <line x1="66" y1="62.0" x2="696" y2="62.0" stroke="#d0d7de"/>
 <text x="58" y="66.0" font-size="11" text-anchor="end" fill="#1f2328">$2,500</text>
 <line x1="685.5" y1="224" x2="685.5" y2="228" stroke="#1f2328"/>
-<text x="685.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">9 Dec</text>
+<text x="685.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">10 Dec</text>
 <line x1="580.5" y1="224" x2="580.5" y2="228" stroke="#1f2328"/>
-<text x="580.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">4 Dec</text>
+<text x="580.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">5 Dec</text>
 <line x1="475.5" y1="224" x2="475.5" y2="228" stroke="#1f2328"/>
-<text x="475.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">29 Nov</text>
+<text x="475.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">30 Nov</text>
 <line x1="370.5" y1="224" x2="370.5" y2="228" stroke="#1f2328"/>
-<text x="370.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">24 Nov</text>
+<text x="370.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">25 Nov</text>
 <line x1="265.5" y1="224" x2="265.5" y2="228" stroke="#1f2328"/>
-<text x="265.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">19 Nov</text>
+<text x="265.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">20 Nov</text>
 <line x1="160.5" y1="224" x2="160.5" y2="228" stroke="#1f2328"/>
-<text x="160.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">14 Nov</text>
+<text x="160.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">15 Nov</text>
 <line x1="66" y1="224" x2="696" y2="224" stroke="#1f2328"/>
 <line x1="66" y1="62" x2="66" y2="224" stroke="#1f2328"/>
 <line x1="66" y1="202.5" x2="696" y2="202.5" stroke="#cf222e" stroke-width="1.5" stroke-dasharray="6 4"/>
 <text x="72" y="197.5" font-size="11" font-weight="700" text-anchor="start" fill="#cf222e" stroke="#ffffff" stroke-width="3" paint-order="stroke">Target $1,199</text>
-<polyline points="73.3,150.7 84.0,150.7 94.3,150.7 105.0,150.7 115.4,150.7 126.0,150.7 136.3,150.7 147.0,150.7 157.3,150.7 167.8,150.7 178.2,150.7 188.8,150.7 199.2,150.7 210.4,150.7 220.4,150.7 231.0,150.7 241.4,150.7 252.0,150.7 262.4,150.7 273.0,150.7 283.4,150.7 294.0,150.7 304.4,150.7 314.9,150.7 325.2,126.9 335.9,126.9 349.5,126.9 366.7,126.9 386.5,116.1 393.7,137.7 406.9,137.7 414.0,137.7 427.6,137.7 435.0,137.7 448.5,137.7 455.8,137.7 468.3,137.7 476.0,137.7 489.7,137.7 497.3,137.7 514.8,94.5 543.1,126.9 568.2,126.9 588.2,137.7 602.4,137.7 615.8,137.7 623.1,137.7 636.7,137.7 644.3,137.7 662.1,127.9 681.6,127.9 689.1,127.9" fill="none" stroke="#0969da" stroke-width="2"/>
-<circle cx="73.3" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-10 08:22: $1,679 at Mwave Australia</title></circle>
-<circle cx="84.0" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-10 20:31: $1,679 at Mwave Australia</title></circle>
-<circle cx="94.3" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-11 08:18: $1,679 at Mwave Australia</title></circle>
-<circle cx="105.0" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-11 20:35: $1,679 at Mwave Australia</title></circle>
-<circle cx="115.4" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-12 08:30: $1,679 at Mwave Australia</title></circle>
-<circle cx="126.0" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-12 20:36: $1,679 at Mwave Australia</title></circle>
-<circle cx="136.3" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-13 08:23: $1,679 at Mwave Australia</title></circle>
-<circle cx="147.0" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-13 20:35: $1,679 at Mwave Australia</title></circle>
-<circle cx="157.3" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-14 08:22: $1,679 at Mwave Australia</title></circle>
-<circle cx="167.8" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-14 20:20: $1,679 at Mwave Australia</title></circle>
-<circle cx="178.2" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-15 08:13: $1,679 at Mwave Australia</title></circle>
-<circle cx="188.8" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-15 20:22: $1,679 at Mwave Australia</title></circle>
-<circle cx="199.2" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-16 08:14: $1,679 at Mwave Australia</title></circle>
-<circle cx="210.4" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-16 20:59: $1,679 at Mwave Australia</title></circle>
-<circle cx="220.4" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-17 08:25: $1,679 at Mwave Australia</title></circle>
-<circle cx="231.0" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-17 20:36: $1,679 at Mwave Australia</title></circle>
-<circle cx="241.4" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-18 08:29: $1,679 at Mwave Australia</title></circle>
-<circle cx="252.0" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-18 20:34: $1,679 at Mwave Australia</title></circle>
-<circle cx="262.4" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-19 08:27: $1,679 at Mwave Australia</title></circle>
-<circle cx="273.0" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-19 20:31: $1,679 at Mwave Australia</title></circle>
-<circle cx="283.4" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-20 08:26: $1,679 at Mwave Australia</title></circle>
-<circle cx="294.0" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-20 20:34: $1,679 at Mwave Australia</title></circle>
-<circle cx="304.4" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-21 08:24: $1,679 at Mwave Australia</title></circle>
-<circle cx="314.9" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-21 20:26: $1,679 at Mwave Australia</title></circle>
-<circle cx="325.2" cy="126.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-22 08:17: $1,899 at Mwave</title></circle>
-<circle cx="335.9" cy="126.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-22 20:25: $1,899 at Mwave</title></circle>
-<circle cx="349.5" cy="126.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-23 11:57: $1,899 at Mwave</title></circle>
-<circle cx="366.7" cy="126.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-24 07:39: $1,899 at Mwave</title></circle>
-<circle cx="386.5" cy="116.1" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-25 06:19: $1,999 at Mwave</title></circle>
-<circle cx="393.7" cy="137.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-25 14:33: $1,799 at Mwave Australia</title></circle>
-<circle cx="406.9" cy="137.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-26 05:33: $1,799 at Mwave Australia</title></circle>
-<circle cx="414.0" cy="137.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-26 13:45: $1,799 at Mwave Australia</title></circle>
-<circle cx="427.6" cy="137.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-27 05:15: $1,799 at Mwave Australia</title></circle>
-<circle cx="435.0" cy="137.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-27 13:45: $1,799 at Mwave Australia</title></circle>
-<circle cx="448.5" cy="137.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-28 05:09: $1,799 at Mwave Australia</title></circle>
-<circle cx="455.8" cy="137.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-28 13:30: $1,799 at Mwave Australia</title></circle>
-<circle cx="468.3" cy="137.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-29 03:47: $1,799 at Mwave Australia</title></circle>
-<circle cx="476.0" cy="137.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-29 12:36: $1,799 at Mwave Australia</title></circle>
-<circle cx="489.7" cy="137.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-30 04:15: $1,799 at Mwave Australia</title></circle>
-<circle cx="497.3" cy="137.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-30 12:55: $1,799 at Mwave Australia</title></circle>
-<circle cx="514.8" cy="94.5" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-01 08:52: $2,199 at Mwave</title></circle>
-<circle cx="543.1" cy="126.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-02 17:14: $1,899 at Mwave</title></circle>
-<circle cx="568.2" cy="126.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-03 22:00: $1,899 at Mwave</title></circle>
-<circle cx="588.2" cy="137.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-04 20:48: $1,799 at Mwave Australia</title></circle>
-<circle cx="602.4" cy="137.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-05 13:02: $1,799 at Mwave Australia</title></circle>
-<circle cx="615.8" cy="137.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-06 04:23: $1,799 at Mwave Australia</title></circle>
-<circle cx="623.1" cy="137.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-06 12:42: $1,799 at Mwave Australia</title></circle>
-<circle cx="636.7" cy="137.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-07 04:12: $1,799 at Mwave Australia</title></circle>
-<circle cx="644.3" cy="137.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-07 12:52: $1,799 at Mwave Australia</title></circle>
-<circle cx="662.1" cy="127.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-08 09:14: $1,890 at CCPU Computers</title></circle>
-<circle cx="681.6" cy="127.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-09 07:32: $1,890 at CCPU Computers</title></circle>
-<circle cx="689.1" cy="127.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-09 16:06: $1,890 at CCPU Computers</title></circle>
-<path d="M97.5 170.4 l6 6 l-6 6 l-6 -6 z" fill="#c2410c" stroke="#ffffff" stroke-width="1"><title>OzBargain 2026-11-11: $1,441 - MSI GeForce RTX 5070 Ti 16G VENTUS 3X PZ OC Graphics Card $1,441 Delivered / VIC, QLD C&amp;C @ Centre Com (expired)</title></path>
+<polyline points="73.3,150.7 84.0,150.7 94.4,150.7 105.0,150.7 115.3,150.7 126.0,150.7 136.3,150.7 146.8,150.7 157.2,150.7 167.8,150.7 178.2,150.7 189.4,150.7 199.4,150.7 210.0,150.7 220.4,150.7 231.0,150.7 241.4,150.7 252.0,150.7 262.4,150.7 273.0,150.7 283.4,150.7 293.9,150.7 304.2,126.9 314.9,126.9 328.5,126.9 345.7,126.9 365.5,116.1 372.7,137.7 385.9,137.7 393.0,137.7 406.6,137.7 414.0,137.7 427.5,137.7 434.8,137.7 447.3,137.7 455.0,137.7 468.7,137.7 476.3,137.7 493.8,94.5 522.1,126.9 547.2,126.9 567.2,137.7 581.4,137.7 594.8,137.7 602.1,137.7 615.7,137.7 623.3,137.7 641.1,127.9 660.6,127.9 668.1,127.9 684.0,127.9" fill="none" stroke="#0969da" stroke-width="2"/>
+<circle cx="73.3" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-11 08:18: $1,679 at Mwave Australia</title></circle>
+<circle cx="84.0" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-11 20:35: $1,679 at Mwave Australia</title></circle>
+<circle cx="94.4" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-12 08:30: $1,679 at Mwave Australia</title></circle>
+<circle cx="105.0" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-12 20:36: $1,679 at Mwave Australia</title></circle>
+<circle cx="115.3" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-13 08:23: $1,679 at Mwave Australia</title></circle>
+<circle cx="126.0" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-13 20:35: $1,679 at Mwave Australia</title></circle>
+<circle cx="136.3" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-14 08:22: $1,679 at Mwave Australia</title></circle>
+<circle cx="146.8" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-14 20:20: $1,679 at Mwave Australia</title></circle>
+<circle cx="157.2" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-15 08:13: $1,679 at Mwave Australia</title></circle>
+<circle cx="167.8" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-15 20:22: $1,679 at Mwave Australia</title></circle>
+<circle cx="178.2" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-16 08:14: $1,679 at Mwave Australia</title></circle>
+<circle cx="189.4" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-16 20:59: $1,679 at Mwave Australia</title></circle>
+<circle cx="199.4" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-17 08:25: $1,679 at Mwave Australia</title></circle>
+<circle cx="210.0" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-17 20:36: $1,679 at Mwave Australia</title></circle>
+<circle cx="220.4" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-18 08:29: $1,679 at Mwave Australia</title></circle>
+<circle cx="231.0" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-18 20:34: $1,679 at Mwave Australia</title></circle>
+<circle cx="241.4" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-19 08:27: $1,679 at Mwave Australia</title></circle>
+<circle cx="252.0" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-19 20:31: $1,679 at Mwave Australia</title></circle>
+<circle cx="262.4" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-20 08:26: $1,679 at Mwave Australia</title></circle>
+<circle cx="273.0" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-20 20:34: $1,679 at Mwave Australia</title></circle>
+<circle cx="283.4" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-21 08:24: $1,679 at Mwave Australia</title></circle>
+<circle cx="293.9" cy="150.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-21 20:26: $1,679 at Mwave Australia</title></circle>
+<circle cx="304.2" cy="126.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-22 08:17: $1,899 at Mwave</title></circle>
+<circle cx="314.9" cy="126.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-22 20:25: $1,899 at Mwave</title></circle>
+<circle cx="328.5" cy="126.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-23 11:57: $1,899 at Mwave</title></circle>
+<circle cx="345.7" cy="126.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-24 07:39: $1,899 at Mwave</title></circle>
+<circle cx="365.5" cy="116.1" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-25 06:19: $1,999 at Mwave</title></circle>
+<circle cx="372.7" cy="137.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-25 14:33: $1,799 at Mwave Australia</title></circle>
+<circle cx="385.9" cy="137.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-26 05:33: $1,799 at Mwave Australia</title></circle>
+<circle cx="393.0" cy="137.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-26 13:45: $1,799 at Mwave Australia</title></circle>
+<circle cx="406.6" cy="137.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-27 05:15: $1,799 at Mwave Australia</title></circle>
+<circle cx="414.0" cy="137.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-27 13:45: $1,799 at Mwave Australia</title></circle>
+<circle cx="427.5" cy="137.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-28 05:09: $1,799 at Mwave Australia</title></circle>
+<circle cx="434.8" cy="137.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-28 13:30: $1,799 at Mwave Australia</title></circle>
+<circle cx="447.3" cy="137.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-29 03:47: $1,799 at Mwave Australia</title></circle>
+<circle cx="455.0" cy="137.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-29 12:36: $1,799 at Mwave Australia</title></circle>
+<circle cx="468.7" cy="137.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-30 04:15: $1,799 at Mwave Australia</title></circle>
+<circle cx="476.3" cy="137.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-30 12:55: $1,799 at Mwave Australia</title></circle>
+<circle cx="493.8" cy="94.5" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-01 08:52: $2,199 at Mwave</title></circle>
+<circle cx="522.1" cy="126.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-02 17:14: $1,899 at Mwave</title></circle>
+<circle cx="547.2" cy="126.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-03 22:00: $1,899 at Mwave</title></circle>
+<circle cx="567.2" cy="137.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-04 20:48: $1,799 at Mwave Australia</title></circle>
+<circle cx="581.4" cy="137.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-05 13:02: $1,799 at Mwave Australia</title></circle>
+<circle cx="594.8" cy="137.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-06 04:23: $1,799 at Mwave Australia</title></circle>
+<circle cx="602.1" cy="137.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-06 12:42: $1,799 at Mwave Australia</title></circle>
+<circle cx="615.7" cy="137.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-07 04:12: $1,799 at Mwave Australia</title></circle>
+<circle cx="623.3" cy="137.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-07 12:52: $1,799 at Mwave Australia</title></circle>
+<circle cx="641.1" cy="127.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-08 09:14: $1,890 at CCPU Computers</title></circle>
+<circle cx="660.6" cy="127.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-09 07:32: $1,890 at CCPU Computers</title></circle>
+<circle cx="668.1" cy="127.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-09 16:06: $1,890 at CCPU Computers</title></circle>
+<circle cx="684.0" cy="127.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-10 10:20: $1,890 at CCPU Computers</title></circle>
+<path d="M76.5 170.4 l6 6 l-6 6 l-6 -6 z" fill="#c2410c" stroke="#ffffff" stroke-width="1"><title>OzBargain 2026-11-11: $1,441 - MSI GeForce RTX 5070 Ti 16G VENTUS 3X PZ OC Graphics Card $1,441 Delivered / VIC, QLD C&amp;C @ Centre Com (expired)</title></path>
 </svg>
