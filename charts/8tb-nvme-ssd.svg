@@ -21,67 +21,66 @@
 <line x1="66" y1="62.0" x2="696" y2="62.0" stroke="#d0d7de"/>
 <text x="58" y="66.0" font-size="11" text-anchor="end" fill="#1f2328">$2,000</text>
 <line x1="685.5" y1="224" x2="685.5" y2="228" stroke="#1f2328"/>
-<text x="685.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">14 Dec</text>
+<text x="685.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">15 Dec</text>
 <line x1="580.5" y1="224" x2="580.5" y2="228" stroke="#1f2328"/>
-<text x="580.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">9 Dec</text>
+<text x="580.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">10 Dec</text>
 <line x1="475.5" y1="224" x2="475.5" y2="228" stroke="#1f2328"/>
-<text x="475.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">4 Dec</text>
+<text x="475.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">5 Dec</text>
 <line x1="370.5" y1="224" x2="370.5" y2="228" stroke="#1f2328"/>
-<text x="370.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">29 Nov</text>
+<text x="370.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">30 Nov</text>
 <line x1="265.5" y1="224" x2="265.5" y2="228" stroke="#1f2328"/>
-<text x="265.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">24 Nov</text>
+<text x="265.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">25 Nov</text>
 <line x1="160.5" y1="224" x2="160.5" y2="228" stroke="#1f2328"/>
-<text x="160.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">19 Nov</text>
+<text x="160.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">20 Nov</text>
 <line x1="66" y1="224" x2="696" y2="224" stroke="#1f2328"/>
 <line x1="66" y1="62" x2="66" y2="224" stroke="#1f2328"/>
 <line x1="66" y1="191.8" x2="696" y2="191.8" stroke="#cf222e" stroke-width="1.5" stroke-dasharray="6 4"/>
 <text x="72" y="186.8" font-size="11" font-weight="700" text-anchor="start" fill="#cf222e" stroke="#ffffff" stroke-width="3" paint-order="stroke">Target $1,199</text>
-<polyline points="73.2,127.0 83.8,127.0 94.2,127.0 105.4,127.0 115.4,127.0 126.0,127.0 136.4,127.0 147.0,127.0 157.4,127.0 168.0,127.0 178.4,127.0 189.0,127.0 199.3,127.0 209.9,127.0 220.2,127.0 230.9,127.0 244.5,127.0 261.7,127.0 281.5,127.0 288.7,127.0 301.9,127.0 309.0,127.0 322.6,127.0 330.0,127.0 343.5,127.0 350.8,127.0 363.3,127.0 371.0,127.0 384.7,127.0 392.3,127.0 409.8,127.0 438.1,127.0 463.2,127.0 483.2,127.0 497.4,127.0 510.8,127.0 518.1,127.0 531.7,127.0 539.3,127.0 557.1,127.0 576.6,127.0 584.1,127.0 600.0,127.0 623.3,127.0 644.2,119.0 664.1,94.6 684.9,94.6" fill="none" stroke="#0969da" stroke-width="2"/>
-<circle cx="73.2" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-15 08:13: $1,599 at Scorptec</title></circle>
-<circle cx="83.8" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-15 20:22: $1,599 at Scorptec</title></circle>
-<circle cx="94.2" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-16 08:14: $1,599 at Scorptec</title></circle>
-<circle cx="105.4" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-16 20:59: $1,599 at Scorptec</title></circle>
-<circle cx="115.4" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-17 08:25: $1,599 at Scorptec</title></circle>
-<circle cx="126.0" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-17 20:36: $1,599 at Scorptec</title></circle>
-<circle cx="136.4" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-18 08:29: $1,599 at Scorptec</title></circle>
-<circle cx="147.0" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-18 20:34: $1,599 at Scorptec</title></circle>
-<circle cx="157.4" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-19 08:27: $1,599 at Scorptec</title></circle>
-<circle cx="168.0" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-19 20:31: $1,599 at Scorptec</title></circle>
-<circle cx="178.4" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-20 08:26: $1,599 at Scorptec</title></circle>
-<circle cx="189.0" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-20 20:34: $1,599 at Scorptec</title></circle>
-<circle cx="199.3" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-21 08:24: $1,599 at Scorptec</title></circle>
-<circle cx="209.9" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-21 20:26: $1,599 at Scorptec</title></circle>
-<circle cx="220.2" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-22 08:17: $1,599 at Scorptec</title></circle>
-<circle cx="230.9" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-22 20:25: $1,599 at Scorptec</title></circle>
-<circle cx="244.5" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-23 11:57: $1,599 at Scorptec</title></circle>
-<circle cx="261.7" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-24 07:39: $1,599 at Scorptec</title></circle>
-<circle cx="281.5" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-25 06:19: $1,599 at Scorptec</title></circle>
-<circle cx="288.7" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-25 14:33: $1,599 at Scorptec</title></circle>
-<circle cx="301.9" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-26 05:33: $1,599 at Scorptec</title></circle>
-<circle cx="309.0" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-26 13:45: $1,599 at Scorptec</title></circle>
-<circle cx="322.6" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-27 05:15: $1,599 at Scorptec</title></circle>
-<circle cx="330.0" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-27 13:45: $1,599 at Scorptec</title></circle>
-<circle cx="343.5" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-28 05:09: $1,599 at Scorptec</title></circle>
-<circle cx="350.8" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-28 13:30: $1,599 at Scorptec</title></circle>
-<circle cx="363.3" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-29 03:47: $1,599 at Scorptec</title></circle>
-<circle cx="371.0" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-29 12:36: $1,599 at Scorptec</title></circle>
-<circle cx="384.7" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-30 04:15: $1,599 at Scorptec</title></circle>
-<circle cx="392.3" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-30 12:55: $1,599 at Scorptec</title></circle>
-<circle cx="409.8" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-01 08:52: $1,599 at Centre Com</title></circle>
-<circle cx="438.1" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-02 17:14: $1,599 at Centre Com</title></circle>
-<circle cx="463.2" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-03 22:00: $1,599 at Scorptec</title></circle>
-<circle cx="483.2" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-04 20:48: $1,599 at Scorptec</title></circle>
-<circle cx="497.4" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-05 13:02: $1,599 at Scorptec</title></circle>
-<circle cx="510.8" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-06 04:23: $1,599 at Scorptec</title></circle>
-<circle cx="518.1" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-06 12:42: $1,599 at Scorptec</title></circle>
-<circle cx="531.7" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-07 04:12: $1,599 at Scorptec</title></circle>
-<circle cx="539.3" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-07 12:52: $1,599 at Scorptec</title></circle>
-<circle cx="557.1" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-08 09:14: $1,599 at Scorptec</title></circle>
-<circle cx="576.6" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-09 07:32: $1,599 at Scorptec</title></circle>
-<circle cx="584.1" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-09 16:06: $1,599 at Scorptec</title></circle>
-<circle cx="600.0" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-10 10:20: $1,599 at Scorptec</title></circle>
-<circle cx="623.3" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-11 12:52: $1,599 at Scorptec</title></circle>
-<circle cx="644.2" cy="119.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-12 12:48: $1,648 at I-Tech</title></circle>
-<circle cx="664.1" cy="94.6" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-13 11:32: $1,799 at Scorptec</title></circle>
-<circle cx="684.9" cy="94.6" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-14 11:19: $1,799 at Scorptec</title></circle>
+<polyline points="73.2,127.0 84.4,127.0 94.4,127.0 105.0,127.0 115.4,127.0 126.0,127.0 136.4,127.0 147.0,127.0 157.4,127.0 168.0,127.0 178.3,127.0 188.9,127.0 199.2,127.0 209.9,127.0 223.5,127.0 240.7,127.0 260.5,127.0 267.7,127.0 280.9,127.0 288.0,127.0 301.6,127.0 309.0,127.0 322.5,127.0 329.8,127.0 342.3,127.0 350.0,127.0 363.7,127.0 371.3,127.0 388.8,127.0 417.1,127.0 442.2,127.0 462.2,127.0 476.4,127.0 489.8,127.0 497.1,127.0 510.7,127.0 518.3,127.0 536.1,127.0 555.6,127.0 563.1,127.0 579.0,127.0 602.3,127.0 623.2,119.0 643.1,94.6 663.9,94.6 689.9,94.6" fill="none" stroke="#0969da" stroke-width="2"/>
+<circle cx="73.2" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-16 08:14: $1,599 at Scorptec</title></circle>
+<circle cx="84.4" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-16 20:59: $1,599 at Scorptec</title></circle>
+<circle cx="94.4" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-17 08:25: $1,599 at Scorptec</title></circle>
+<circle cx="105.0" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-17 20:36: $1,599 at Scorptec</title></circle>
+<circle cx="115.4" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-18 08:29: $1,599 at Scorptec</title></circle>
+<circle cx="126.0" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-18 20:34: $1,599 at Scorptec</title></circle>
+<circle cx="136.4" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-19 08:27: $1,599 at Scorptec</title></circle>
+<circle cx="147.0" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-19 20:31: $1,599 at Scorptec</title></circle>
+<circle cx="157.4" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-20 08:26: $1,599 at Scorptec</title></circle>
+<circle cx="168.0" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-20 20:34: $1,599 at Scorptec</title></circle>
+<circle cx="178.3" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-21 08:24: $1,599 at Scorptec</title></circle>
+<circle cx="188.9" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-21 20:26: $1,599 at Scorptec</title></circle>
+<circle cx="199.2" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-22 08:17: $1,599 at Scorptec</title></circle>
+<circle cx="209.9" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-22 20:25: $1,599 at Scorptec</title></circle>
+<circle cx="223.5" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-23 11:57: $1,599 at Scorptec</title></circle>
+<circle cx="240.7" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-24 07:39: $1,599 at Scorptec</title></circle>
+<circle cx="260.5" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-25 06:19: $1,599 at Scorptec</title></circle>
+<circle cx="267.7" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-25 14:33: $1,599 at Scorptec</title></circle>
+<circle cx="280.9" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-26 05:33: $1,599 at Scorptec</title></circle>
+<circle cx="288.0" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-26 13:45: $1,599 at Scorptec</title></circle>
+<circle cx="301.6" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-27 05:15: $1,599 at Scorptec</title></circle>
+<circle cx="309.0" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-27 13:45: $1,599 at Scorptec</title></circle>
+<circle cx="322.5" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-28 05:09: $1,599 at Scorptec</title></circle>
+<circle cx="329.8" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-28 13:30: $1,599 at Scorptec</title></circle>
+<circle cx="342.3" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-29 03:47: $1,599 at Scorptec</title></circle>
+<circle cx="350.0" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-29 12:36: $1,599 at Scorptec</title></circle>
+<circle cx="363.7" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-30 04:15: $1,599 at Scorptec</title></circle>
+<circle cx="371.3" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-30 12:55: $1,599 at Scorptec</title></circle>
+<circle cx="388.8" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-01 08:52: $1,599 at Centre Com</title></circle>
+<circle cx="417.1" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-02 17:14: $1,599 at Centre Com</title></circle>
+<circle cx="442.2" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-03 22:00: $1,599 at Scorptec</title></circle>
+<circle cx="462.2" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-04 20:48: $1,599 at Scorptec</title></circle>
+<circle cx="476.4" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-05 13:02: $1,599 at Scorptec</title></circle>
+<circle cx="489.8" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-06 04:23: $1,599 at Scorptec</title></circle>
+<circle cx="497.1" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-06 12:42: $1,599 at Scorptec</title></circle>
+<circle cx="510.7" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-07 04:12: $1,599 at Scorptec</title></circle>
+<circle cx="518.3" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-07 12:52: $1,599 at Scorptec</title></circle>
+<circle cx="536.1" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-08 09:14: $1,599 at Scorptec</title></circle>
+<circle cx="555.6" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-09 07:32: $1,599 at Scorptec</title></circle>
+<circle cx="563.1" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-09 16:06: $1,599 at Scorptec</title></circle>
+<circle cx="579.0" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-10 10:20: $1,599 at Scorptec</title></circle>
+<circle cx="602.3" cy="127.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-11 12:52: $1,599 at Scorptec</title></circle>
+<circle cx="623.2" cy="119.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-12 12:48: $1,648 at I-Tech</title></circle>
+<circle cx="643.1" cy="94.6" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-13 11:32: $1,799 at Scorptec</title></circle>
+<circle cx="663.9" cy="94.6" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-14 11:19: $1,799 at Scorptec</title></circle>
+<circle cx="689.9" cy="94.6" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-15 17:00: $1,799 at Scorptec</title></circle>
 </svg>
