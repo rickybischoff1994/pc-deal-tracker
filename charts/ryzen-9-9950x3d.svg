@@ -38,7 +38,7 @@
 <line x1="66" y1="62" x2="66" y2="224" stroke="#1f2328"/>
 <line x1="66" y1="144.1" x2="696" y2="144.1" stroke="#cf222e" stroke-width="1.5" stroke-dasharray="6 4"/>
 <text x="72" y="139.1" font-size="11" font-weight="700" text-anchor="start" fill="#cf222e" stroke="#ffffff" stroke-width="3" paint-order="stroke">Target $899</text>
-<polyline points="73.4,100.9 84.0,100.9 94.3,100.9 104.9,100.9 115.2,101.1 125.9,101.1 139.5,101.1 156.7,101.1 176.5,101.1 183.7,101.1 196.9,101.1 204.0,110.6 217.6,110.6 225.0,110.6 238.5,110.6 245.8,110.6 258.3,110.6 266.0,110.6 279.7,110.6 287.3,110.6 304.8,110.6 333.1,110.6 358.2,110.6 378.2,110.6 392.4,110.6 405.8,110.6 413.1,110.6 426.7,110.6 434.3,110.6 452.1,110.6 471.6,110.6 479.1,110.6 495.0,110.6 518.3,105.2 539.2,105.2 559.1,105.2 579.9,105.2 605.9,154.7 624.7,154.7 637.9,154.7 643.4,154.7 655.8,154.7 663.6,154.7 676.7,154.7" fill="none" stroke="#0969da" stroke-width="2"/>
+<polyline points="73.4,100.9 84.0,100.9 94.3,100.9 104.9,100.9 115.2,101.1 125.9,101.1 139.5,101.1 156.7,101.1 176.5,101.1 183.7,101.1 196.9,101.1 204.0,110.6 217.6,110.6 225.0,110.6 238.5,110.6 245.8,110.6 258.3,110.6 266.0,110.6 279.7,110.6 287.3,110.6 304.8,110.6 333.1,110.6 358.2,110.6 378.2,110.6 392.4,110.6 405.8,110.6 413.1,110.6 426.7,110.6 434.3,110.6 452.1,110.6 471.6,110.6 479.1,110.6 495.0,110.6 518.3,105.2 539.2,105.2 559.1,105.2 579.9,105.2 605.9,154.7 624.7,154.7 637.9,154.7 643.4,154.7 655.8,154.7 663.6,154.7 676.7,154.7 684.5,154.7" fill="none" stroke="#0969da" stroke-width="2"/>
 <circle cx="73.4" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-20 08:26: $939 at PC Case Gear</title></circle>
 <circle cx="84.0" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-20 20:34: $939 at PC Case Gear</title></circle>
 <circle cx="94.3" cy="100.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-21 08:24: $939 at PC Case Gear</title></circle>
@@ -83,5 +83,6 @@
 <circle cx="655.8" cy="154.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-18 02:01: $889.20 at Mwave</title></circle>
 <circle cx="663.6" cy="154.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-18 10:58: $889.20 at Mwave</title></circle>
 <circle cx="676.7" cy="154.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-19 01:56: $889.20 at Mwave</title></circle>
+<circle cx="684.5" cy="154.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-19 10:52: $889.20 at Mwave</title></circle>
 <path d="M244.5 161.4 l6 6 l-6 6 l-6 -6 z" fill="#c2410c" stroke="#ffffff" stroke-width="1"><title>OzBargain 2026-11-28: $877.39 - AMD Ryzen 9 9950x3d Box $877.39 Delivered @ Amazon AU via Amazon UK (expired)</title></path>
 </svg>
