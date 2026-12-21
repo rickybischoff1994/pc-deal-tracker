@@ -36,7 +36,7 @@
 <line x1="66" y1="62" x2="66" y2="224" stroke="#1f2328"/>
 <line x1="66" y1="208.1" x2="696" y2="208.1" stroke="#cf222e" stroke-width="1.5" stroke-dasharray="6 4"/>
 <text x="72" y="203.1" font-size="11" font-weight="700" text-anchor="start" fill="#cf222e" stroke="#ffffff" stroke-width="3" paint-order="stroke">Target $349</text>
-<polyline points="73.2,204.9 83.9,204.9 97.5,204.9 114.7,204.9 134.5,204.9 141.7,204.9 154.9,204.9 162.0,204.9 175.6,204.9 183.0,204.9 196.5,204.9 203.8,204.9 216.3,204.9 224.0,204.9 237.7,204.9 245.3,204.9 262.8,204.9 291.1,204.9 316.2,204.9 336.2,204.9 350.4,204.9 363.8,204.9 371.1,204.9 384.7,204.9 392.3,204.9 410.1,204.9 429.6,204.9 437.1,204.9 453.0,204.9 476.3,204.9 497.2,204.9 517.1,204.9 537.9,204.9 563.9,204.9 582.7,204.9 595.9,204.9 601.4,204.9 613.8,204.9 621.6,204.9 634.7,204.9 642.5,204.9 655.0,204.9 662.7,204.9 676.3,204.9" fill="none" stroke="#0969da" stroke-width="2"/>
+<polyline points="73.2,204.9 83.9,204.9 97.5,204.9 114.7,204.9 134.5,204.9 141.7,204.9 154.9,204.9 162.0,204.9 175.6,204.9 183.0,204.9 196.5,204.9 203.8,204.9 216.3,204.9 224.0,204.9 237.7,204.9 245.3,204.9 262.8,204.9 291.1,204.9 316.2,204.9 336.2,204.9 350.4,204.9 363.8,204.9 371.1,204.9 384.7,204.9 392.3,204.9 410.1,204.9 429.6,204.9 437.1,204.9 453.0,204.9 476.3,204.9 497.2,204.9 517.1,204.9 537.9,204.9 563.9,204.9 582.7,204.9 595.9,204.9 601.4,204.9 613.8,204.9 621.6,204.9 634.7,204.9 642.5,204.9 655.0,204.9 662.7,204.9 676.3,204.9 684.3,204.9" fill="none" stroke="#0969da" stroke-width="2"/>
 <circle cx="73.2" cy="204.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-22 08:17: $359 at Computer &amp; Parts Land</title></circle>
 <circle cx="83.9" cy="204.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-22 20:25: $359 at Computer &amp; Parts Land</title></circle>
 <circle cx="97.5" cy="204.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-23 11:57: $359 at Computer &amp; Parts Land</title></circle>
@@ -81,5 +81,6 @@
 <circle cx="655.0" cy="204.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-20 01:09: $359 at Computer &amp; Parts Land</title></circle>
 <circle cx="662.7" cy="204.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-20 09:59: $359 at Computer &amp; Parts Land</title></circle>
 <circle cx="676.3" cy="204.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-21 01:26: $359 at Computer &amp; Parts Land</title></circle>
+<circle cx="684.3" cy="204.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-21 10:41: $359 at Computer &amp; Parts Land</title></circle>
 <path d="M370.5 98.4 l6 6 l-6 6 l-6 -6 z" fill="#c2410c" stroke="#ffffff" stroke-width="1"><title>OzBargain 2026-12-06: $669.27 - Corsair Vengeance RGB Ddr5 RAM 32GB (2x16gb) up to 6000MHz Cl30 $669.27 (RRP $982) Delivered @ Amazon UK via AU (expired)</title></path>
 </svg>
