@@ -14,7 +14,7 @@ PC **twice a day** (7:37am and 7:37pm Brisbane time), using GitHub Actions. It l
 ## Today's prices
 
 <!-- PRICES:START -->
-_Last checked: 2026-12-25 11:44 (Brisbane time) · Sources: StaticICE (~15 stores), Mwave, OzBargain_
+_Last checked: 2026-12-26 02:49 (Brisbane time) · Sources: StaticICE (~15 stores), Mwave, OzBargain_
 
 ### Summary
 
@@ -27,10 +27,10 @@ _Last checked: 2026-12-25 11:44 (Brisbane time) · Sources: StaticICE (~15 store
 | <img src="https://assets.msy.com.au/newsite/images/202411/goods_img/AMD-CPU-AMD-Ryzen-7-9800X3D-8-Core-AM5-5-2GHz-CPU-Processor-100-100001084WOF-2.jpg" width="40"> | [Ryzen 7 9800X3D](#ryzen-7-9800x3d) | **$595** | $549 | — | CCPU Computers |
 | <img src="https://cdn.shopify.com/s/files/1/0708/6633/7923/files/amd_ryzen_7_9850x3d_am5_56ghz_cpu_processor_ac94847_33169.jpg?v=1787795180" width="40"> | [Ryzen 7 9850X3D](#ryzen-7-9850x3d) | **$645.05** | $699 | ✅ | Mwave |
 | <img src="https://cdn.shopify.com/s/files/1/0708/6633/7923/files/amd_ryzen_9_9950x3d_16core_am5_43_ghz_unlocked_cpu_processor_ac82657_58756.jpg?v=1787795178" width="40"> | [Ryzen 9 9950X3D](#ryzen-9-9950x3d) | **$889.20** | $899 | ✅ | Mwave |
-| <img src="https://assets.umart.com.au/newsite/images/202307/goods_img/Corsair-32GB-2x16GB-CMK32GX5M2B6000C30-Vengeance-6000MHz-CL30-DDR5-RAM-3.jpg" width="40"> | [DDR5 32GB (2x16GB) 6000MHz CL30](#ddr5-32gb-2x16gb-6000mhz-cl30) | **$359** | $349 | — | Computer & Parts Land |
+| <img src="https://assets.msy.com.au/newsite/images/202307/goods_img/Corsair-32GB-2x16GB-CMK32GX5M2B6000C30-Vengeance-6000MHz-CL30-DDR5-RAM-3.jpg" width="40"> | [DDR5 32GB (2x16GB) 6000MHz CL30](#ddr5-32gb-2x16gb-6000mhz-cl30) | **$359** | $349 | — | Computer & Parts Land |
 | <img src="https://cdn.shopify.com/s/files/1/0708/6633/7923/files/klevv_cras_v_rgb_64gb_2x_32gb_ddr5_6000mhz_c30_desktop_memory_black_ac78807_77990.jpg?v=1787797249" width="40"> | [DDR5 64GB (2x32GB) 6000MHz CL30](#ddr5-64gb-2x32gb-6000mhz-cl30) | **$959** | $899 | — | Computer & Parts Land |
 | <img src="https://assets.umart.com.au/newsite/images/202508/goods_img/SSD-Hard-Drives-Transcend-2TB-TS2TMTE260S-NVMe-PCIe-Gen5-M-2-2280-SSD-5.jpg" width="40"> | [2TB NVMe SSD](#2tb-nvme-ssd) | **$226.70** | $219 | — | Computer & Parts Land |
-| <img src="https://assets.umart.com.au/newsite/images/202411/goods_img/SSD-Hard-Drives-KLEVV-4TB-CRAS-C910-K04TBM2SP0-C91-PCIe-4-0-NVMe-M-2-2280-SSD-4.jpg" width="40"> | [4TB NVMe SSD](#4tb-nvme-ssd) | **$449** | $429 | — | Computer & Parts Land |
+| <img src="https://assets.msy.com.au/newsite/images/202411/goods_img/SSD-Hard-Drives-KLEVV-4TB-CRAS-C910-K04TBM2SP0-C91-PCIe-4-0-NVMe-M-2-2280-SSD-4.jpg" width="40"> | [4TB NVMe SSD](#4tb-nvme-ssd) | **$449** | $429 | — | Computer & Parts Land |
 | <img src="https://cdn.shopify.com/s/files/1/0708/6633/7923/files/lexar_nm790_8tb_pcie_40_nvme_m2_ssd_lnm790x008trnnnu_ac80859_85102.jpg?v=1787786209" width="40"> | [8TB NVMe SSD](#8tb-nvme-ssd) | **$1,799** | $1,199 | — | Scorptec |
 
 ## Graphics cards
@@ -45,7 +45,7 @@ Target: **$1,099**
 | 🎮 | **$1,349** | Scorptec | 1. [[RX9070XT 16GB-A] PowerColor Reaper Radeon RX 9070 XT 16GB-A, 16GB GD…](https://www.scorptec.com.au/product/graphics-cards/amd/115802-rx9070xt-16gb-a) | ⚪ check site |
 | <img src="https://cdn.shopify.com/s/files/1/0708/6633/7923/files/xfx_amd_radeon_rx_9070xt_swift_triple_fan_gaming_edition_16gb_gddr6_video_card_ac87627_35009.jpg?v=1787748341" width="60"> | **$1,380** | CCPU Computers | 2. [XFX Swift RX 9070XT 16GB Triple Fan Gaming RX-97TSWF3B9](https://www.ccpu.com.au/product/xfx-swift-rx-9070xt-16gb-triple-fan-gaming-rx-97tswf3b9/)<br><sub>Also: [$1,399 Scorptec](https://www.scorptec.com.au/product/graphics-cards/amd/117063-rx-97tswf3b9)</sub> | ⚪ check site |
 | 🎮 | **$1,390** | CCPU Computers | 3. [Gigabyte R9070XTGAMING-OC-16GD Radeon RX 9070 XT Gaming 16GB OC](https://www.ccpu.com.au/product/gigabyte-r9070xtgaming-oc-16gd-radeon-rx-9070-xt-gaming-16gb-oc/) | ⚪ check site |
-| <img src="https://assets.msy.com.au/newsite/images/202604/goods_img/Asus-Prime-Radeon-RX-9070-XT-16G-OC-Graphics-Card-White-PRIME-RX9070XT-O16G-WHITE-2.jpg" width="60"> | **$1,399** | Scorptec | 4. [[PRIME-RX9070XT-O16G-WHITE] ASUS Prime Radeon RX 9070 XT White OC Edi…](https://www.scorptec.com.au/product/graphics-cards/amd/122361-prime-rx9070xt-o16g-white) | ⚪ check site |
+| 🎮 | **$1,399** | Scorptec | 4. [[PRIME-RX9070XT-O16G-WHITE] ASUS Prime Radeon RX 9070 XT White OC Edi…](https://www.scorptec.com.au/product/graphics-cards/amd/122361-prime-rx9070xt-o16g-white) | ⚪ check site |
 | 🎮 | **$1,410** | CCPU Computers | 5. [PowerColor Radeon Reaper RX9070XT 16G-A](https://www.ccpu.com.au/product/powercolor-radeon-reaper-rx9070xt-16g-a-rx9070xt-16gb-a/) | ⚪ check site |
 
 <details>
@@ -91,11 +91,11 @@ Target: **$1,199**
 
 | | Price | Store | Product | Stock |
 |---|---:|---|---|---|
-| 🎮 | **$1,990** | CCPU Computers | 1. [Palit NE7507T019T2-GB2031U RTX5070Ti GAMINGPRO-S 16GB](https://www.ccpu.com.au/product/palit-ne7507t019t2-gb2031u-rtx5070ti-gamingpro-s-16gb-ne7507t019t2-g1u/) | ⚪ check site |
+| <img src="https://assets.umart.com.au/newsite/images/202609/goods_img/PNY-GeForce-RTX-5070-Ti-OC-16GB-Slim-Graphics-Card-VCG5070T16DFSXPB1-O-10.jpg" width="60"> | **$1,990** | CCPU Computers | 1. [PNY RTX 5070 Ti Slim OC 16GB GDDR7 Dual-Fan VCG5070T16DFSXPB1-O](https://www.ccpu.com.au/product/pny-rtx-5070-ti-slim-oc-16gb-gddr7-dual-fan-vcg5070t16dfsxpb1-o/)<br><sub>Also: [$2,099 Scorptec](https://www.scorptec.com.au/product/graphics-cards/nvidia/129548-vcg5070t16dfsxpb1-o) · [$2,099 UMart](https://www.umart.com.au/product/pny-geforce-rtx-5070-ti-oc-16gb-slim-graphics-card-vcg5070t16dfsxpb1-o-96168) · [$2,099 MSY](https://www.msy.com.au/product/pny-geforce-rtx-5070-ti-oc-16gb-slim-graphics-card-vcg5070t16dfsxpb1-o-96168)</sub> | ⚪ check site |
 | 🎮 | **$1,990** | CCPU Computers | 2. [PNY VCG5070T16TFXXPB1-O GeForce RTX 5070 Ti ARGB EPIC-X RGB Triple Fa…](https://www.ccpu.com.au/product/pny-vcg5070t16tfxxpb1-o-geforce-rtx-5070-ti-argb-epic-x-rgb-triple-fan/) | ⚪ check site |
-| <img src="https://assets.umart.com.au/newsite/images/202609/goods_img/PNY-GeForce-RTX-5070-Ti-OC-16GB-Slim-Graphics-Card-VCG5070T16DFSXPB1-O-10.jpg" width="60"> | **$1,990** | CCPU Computers | 3. [PNY RTX 5070 Ti Slim OC 16GB GDDR7 Dual-Fan VCG5070T16DFSXPB1-O](https://www.ccpu.com.au/product/pny-rtx-5070-ti-slim-oc-16gb-gddr7-dual-fan-vcg5070t16dfsxpb1-o/)<br><sub>Also: [$2,099 UMart](https://www.umart.com.au/product/pny-geforce-rtx-5070-ti-oc-16gb-slim-graphics-card-vcg5070t16dfsxpb1-o-96168) · [$2,099 MSY](https://www.msy.com.au/product/pny-geforce-rtx-5070-ti-oc-16gb-slim-graphics-card-vcg5070t16dfsxpb1-o-96168) · [$2,099 Scorptec](https://www.scorptec.com.au/product/graphics-cards/nvidia/129548-vcg5070t16dfsxpb1-o)</sub> | ⚪ check site |
-| 🎮 | **$1,999** | Scorptec | 4. [[ZT-B50710J2-10P] ZOTAC GAMING GeForce RTX 5070 Ti SOLID CORE OC, 16GB](https://www.scorptec.com.au/product/graphics-cards/nvidia/119778-zt-b50710j2-10p) | ⚪ check site |
-| 🎮 | **$1,999** | Scorptec | 5. [[ZT-B50710Q2-10P] ZOTAC GAMING GeForce RTX 5070 Ti SOLID CORE OC Whit…](https://www.scorptec.com.au/product/graphics-cards/nvidia/119777-zt-b50710q2-10p) | ⚪ check site |
+| 🎮 | **$1,990** | CCPU Computers | 3. [Palit NE7507T019T2-GB2031U RTX5070Ti GAMINGPRO-S 16GB](https://www.ccpu.com.au/product/palit-ne7507t019t2-gb2031u-rtx5070ti-gamingpro-s-16gb-ne7507t019t2-g1u/) | ⚪ check site |
+| 🎮 | **$1,999** | Scorptec | 4. [[ZT-B50710Q2-10P] ZOTAC GAMING GeForce RTX 5070 Ti SOLID CORE OC Whit…](https://www.scorptec.com.au/product/graphics-cards/nvidia/119777-zt-b50710q2-10p) | ⚪ check site |
+| 🎮 | **$1,999** | Scorptec | 5. [[ZT-B50710J2-10P] ZOTAC GAMING GeForce RTX 5070 Ti SOLID CORE OC, 16GB](https://www.scorptec.com.au/product/graphics-cards/nvidia/119778-zt-b50710j2-10p) | ⚪ check site |
 
 <details>
 <summary>OzBargain deal history, last 12 months (5)</summary>
@@ -119,7 +119,7 @@ Target: **$1,799**
 | 🎮 | **$2,999** | Scorptec | 2. [[NE75080019T2-GB2031Y] Palit GeForce RTX 5080 GamingPro V1, 16GB](https://www.scorptec.com.au/product/graphics-cards/nvidia/118318-ne75080019t2-gb2031y) | ⚪ check site |
 | 🎮 | **$3,030** | CCPU Computers | 3. [Palit NE75080019T2-GB2035S RTX 5080 Infinity 3 16GB](https://www.ccpu.com.au/product/palit-ne75080019t2-gb2035s-rtx-5080-infinity-3-16gb-ne75080019t2-35/)<br><sub>Also: [$3,049 Scorptec](https://www.scorptec.com.au/product/graphics-cards/nvidia/126954-ne75080019t2-gb2035s) · [$3,299 PC Case Gear](https://www.pccasegear.com/products/73434/palit-geforce-rtx-5080-infinity-3-gddr7-16gb)</sub> | ⚪ check site |
 | 🎮 | **$3,080** | CCPU Computers | 4. [PNY Geforce RTX 5080 16GB VCG508016TFXPB1](https://www.ccpu.com.au/product/pny-geforce-rtx-5080-16gb-vcg508016tfxpb1/) | ⚪ check site |
-| <img src="https://cdn.shopify.com/s/files/1/0708/6633/7923/files/inno3d_geforce_rtx_5080_x3_oc_16gb_video_card_ac82069_75886.jpg?v=1787785845" width="60"> | **$3,099** | Scorptec | 5. [[N50803-16D7-176068N] Inno3D GeForce RTX 5080 X3, 16GB](https://www.scorptec.com.au/product/graphics-cards/nvidia/117058-n50803-16d7-176068n) | ⚪ check site |
+| <img src="https://cdn.shopify.com/s/files/1/0708/6633/7923/files/inno3d_geforce_rtx_5080_x3_oc_16gb_video_card_ac82069_75886.jpg?v=1787785845" width="60"> | **$3,099** | Scorptec | 5. [[N50803-16D7X-17603930] Inno3D GeForce RTX 5080 X3 OC, 16GB](https://www.scorptec.com.au/product/graphics-cards/nvidia/117059-n50803-16d7x-17603930)<br><sub>Also: [$3,290.48 MegaBuy](https://www.megabuy.com.au/inno3d-nvidia-geforce-rtx-5080-x3-oc-16gb-gddr7-2640mhz-boost-clock-ram-30-gbps-3x-dp-1xhdmi-p1396142.html) · [$3,299 PC Case Gear](https://www.pccasegear.com/products/68772/inno3d-geforce-rtx-5080-x3-oc-gddr7-16gb)</sub> | ⚪ check site |
 
 <details>
 <summary>OzBargain deal history, last 12 months (5)</summary>
@@ -140,10 +140,10 @@ Target: **$4,200**
 | | Price | Store | Product | Stock |
 |---|---:|---|---|---|
 | 🎮 | **$11,499** | PC Case Gear | 1. [PNY GeForce RTX 5090 Triple Fan GDDR7 32GB [VCG509032TFXPB1] [Avail: …](https://www.pccasegear.com/products/69361/pny-geforce-rtx-5090-triple-fan-gddr7-32gb) | 🟢 in stock |
-| 🎮 | **$11,499** | PC Case Gear | 2. [ZOTAC Gaming GeForce RTX 5090 SOLID OC GDDR7 32GB [ZT-B50900J-10P] [A…](https://www.pccasegear.com/products/68098/zotac-gaming-geforce-rtx-5090-solid-oc-gddr7-32gb)<br><sub>Also: [$11,999 PLE Computers](https://www.ple.com.au/products/672353/zotac-gaming-geforce-rtx-5090-solid-oc-32gb-gddr7-) · [$12,999 Scorptec](https://www.scorptec.com.au/product/graphics-cards/nvidia/115884-zt-b50900j-10p)</sub> | 🟢 in stock |
-| 🎮 | **$11,499** | PC Case Gear | 3. [PNY GeForce RTX 5090 Triple Fan OC GDDR7 32GB [VCG509032TFXPB1-O] [Av…](https://www.pccasegear.com/products/69120/pny-geforce-rtx-5090-triple-fan-oc-gddr7-32gb)<br><sub>Also: [$12,449 PLE Computers](https://www.ple.com.au/products/672771/pny-geforce-rtx-5090-triple-fan-oc-32gb-gddr7) · [$12,499 Scorptec](https://www.scorptec.com.au/product/graphics-cards/nvidia/116124-vcg509032tfxpb1-o) · [$13,858.70 MegaBuy](https://www.megabuy.com.au/pny-graphics-cardrtx509032gbtrplfanocpbpny-gpu-p1439515.html)</sub> | 🟢 in stock |
-| 🎮 | **$11,999** | PLE Computers | 4. [Gigabyte GeForce RTX 5090 AORUS MASTER ICE 32GB GDDR7 (White) (GV-N50…](https://www.ple.com.au/products/672363/gigabyte-geforce-rtx-5090-aorus-master-ice-32gb-gddr7-white)<br><sub>Also: [$13,899 Scorptec](https://www.scorptec.com.au/product/graphics-cards/nvidia/116283-gv-n5090aorusm-ice-32gd) · [$13,999 Computer Alliance](https://www.computeralliance.com.au/product/gigabyte-aorus-rtx-5090-master-ice-32g-graphics-card/)</sub> | ⚪ check site |
-| 🎮 | **$11,999** | PC Case Gear | 5. [Gigabyte Aorus GeForce RTX 5090 Xtreme Waterforce GDDR7 32GB [GV-N509…](https://www.pccasegear.com/products/68294/gigabyte-aorus-geforce-rtx-5090-xtreme-waterforce-gddr7-32gb) | 🟢 in stock |
+| 🎮 | **$11,499** | PC Case Gear | 2. [PNY GeForce RTX 5090 Triple Fan OC GDDR7 32GB [VCG509032TFXPB1-O] [Av…](https://www.pccasegear.com/products/69120/pny-geforce-rtx-5090-triple-fan-oc-gddr7-32gb)<br><sub>Also: [$12,449 PLE Computers](https://www.ple.com.au/products/672771/pny-geforce-rtx-5090-triple-fan-oc-32gb-gddr7) · [$12,499 Scorptec](https://www.scorptec.com.au/product/graphics-cards/nvidia/116124-vcg509032tfxpb1-o) · [$13,858.70 MegaBuy](https://www.megabuy.com.au/pny-graphics-cardrtx509032gbtrplfanocpbpny-gpu-p1439515.html)</sub> | 🟢 in stock |
+| 🎮 | **$11,499** | PC Case Gear | 3. [ZOTAC Gaming GeForce RTX 5090 SOLID OC GDDR7 32GB [ZT-B50900J-10P] [A…](https://www.pccasegear.com/products/68098/zotac-gaming-geforce-rtx-5090-solid-oc-gddr7-32gb)<br><sub>Also: [$11,999 PLE Computers](https://www.ple.com.au/products/672353/zotac-gaming-geforce-rtx-5090-solid-oc-32gb-gddr7-) · [$12,999 Scorptec](https://www.scorptec.com.au/product/graphics-cards/nvidia/115884-zt-b50900j-10p)</sub> | 🟢 in stock |
+| 🎮 | **$11,999** | PC Case Gear | 4. [Gigabyte Aorus GeForce RTX 5090 Master GDDR7 32GB [GV-N5090AORUS-M-32…](https://www.pccasegear.com/products/68082/gigabyte-aorus-geforce-rtx-5090-master-gddr7-32gb) | 🟢 in stock |
+| 🎮 | **$11,999** | PC Case Gear | 5. [Gigabyte Aorus GeForce RTX 5090 Infinity GDDR7 32GB [GV-N5090AORUS-IF…](https://www.pccasegear.com/products/74057/gigabyte-aorus-geforce-rtx-5090-infinity-gddr7-32gb) | 🟢 in stock |
 
 ## Processors
 
@@ -155,10 +155,10 @@ Target: **$549**
 | | Price | Store | Product | Stock |
 |---|---:|---|---|---|
 | <img src="https://assets.msy.com.au/newsite/images/202411/goods_img/AMD-CPU-AMD-Ryzen-7-9800X3D-8-Core-AM5-5-2GHz-CPU-Processor-100-100001084WOF-2.jpg" width="60"> | **$595** | CCPU Computers | 1. [AMD RYZEN 7 9800X3D CPU 100-100001084WOF](https://www.ccpu.com.au/product/amd-ryzen-7-9800x3d-cpu-100-100001084wof/) | ⚪ check site |
-| <img src="https://assets.msy.com.au/newsite/images/202411/goods_img/AMD-CPU-AMD-Ryzen-7-9800X3D-8-Core-AM5-5-2GHz-CPU-Processor-100-100001084WOF-2.jpg" width="60"> | **$609** | JW Computers | 2. [AMD Ryzen 7 9800X3D 8 Core 16 Threads AM5 Processor](https://www.jw.com.au/product/amd-ryzen-7-9800x3d-8-core-processor) | ⚪ check site |
+| <img src="https://assets.msy.com.au/newsite/images/202411/goods_img/AMD-CPU-AMD-Ryzen-7-9800X3D-8-Core-AM5-5-2GHz-CPU-Processor-100-100001084WOF-2.jpg" width="60"> | **$609** | Computer & Parts Land | 2. [AMD 100-100001084WOF Ryzen 7 9800X3D Desktop Processor](https://cplonline.com.au/amd-100-100001084wof-ryzen-7-9800x3d-desktop-processor.html) | ⚪ check site |
 | <img src="https://assets.msy.com.au/newsite/images/202411/goods_img/AMD-CPU-AMD-Ryzen-7-9800X3D-8-Core-AM5-5-2GHz-CPU-Processor-100-100001084WOF-2.jpg" width="60"> | **$609** | MSY | 3. [100-100001084WOF AMD Ryzen 7 9800X3D 8 Core AM5 5.2GHz CPU Proces(In …](https://www.msy.com.au/product/amd-ryzen-7-9800x3d-8-core-am5-5-2ghz-cpu-processor-100-100001084wof-80125) | 🟢 in stock |
-| <img src="https://assets.umart.com.au/newsite/images/202411/goods_img/AMD-CPU-AMD-Ryzen-7-9800X3D-8-Core-AM5-5-2GHz-CPU-Processor-100-100001084WOF-2.jpg" width="60"> | **$609** | UMart | 4. [100-100001084WOF AMD Ryzen 7 9800X3D 8 Core AM5 5.2GHz CPU Proces(In …](https://www.umart.com.au/product/amd-ryzen-7-9800x3d-8-core-am5-5-2ghz-cpu-processor-100-100001084wof-80125) | 🟢 in stock |
-| <img src="https://assets.msy.com.au/newsite/images/202411/goods_img/AMD-CPU-AMD-Ryzen-7-9800X3D-8-Core-AM5-5-2GHz-CPU-Processor-100-100001084WOF-2.jpg" width="60"> | **$609** | PC Case Gear | 5. [AMD Ryzen 7 9800X3D Processor [100-100001084WOF] [Avail: In Stock]](https://www.pccasegear.com/products/67543/amd-ryzen-7-9800x3d-processor) | 🟢 in stock |
+| <img src="https://assets.msy.com.au/newsite/images/202411/goods_img/AMD-CPU-AMD-Ryzen-7-9800X3D-8-Core-AM5-5-2GHz-CPU-Processor-100-100001084WOF-2.jpg" width="60"> | **$609** | Scorptec | 4. [[100-100001084WOF] AMD Ryzen 7 9800X3D Desktop Processor](https://www.scorptec.com.au/product/cpu/amd-socket-am5/114321-100-100001084wof) | ⚪ check site |
+| <img src="https://assets.msy.com.au/newsite/images/202411/goods_img/AMD-CPU-AMD-Ryzen-7-9800X3D-8-Core-AM5-5-2GHz-CPU-Processor-100-100001084WOF-2.jpg" width="60"> | **$609** | JW Computers | 5. [AMD Ryzen 7 9800X3D 8 Core 16 Threads AM5 Processor](https://www.jw.com.au/product/amd-ryzen-7-9800x3d-8-core-processor) | ⚪ check site |
 
 <details>
 <summary>OzBargain deal history, last 12 months (14)</summary>
@@ -189,7 +189,7 @@ Target: **$699**
 |---|---:|---|---|---|
 | <img src="https://cdn.shopify.com/s/files/1/0708/6633/7923/files/amd_ryzen_7_9850x3d_am5_56ghz_cpu_processor_ac94847_33169.jpg?v=1787795180" width="60"> | **$645.05** ✅ | Mwave | 1. [AMD Ryzen 7 9850X3D 8 Core AM5 up to 5.6GHz Unlocked CPU Processor](https://www.mwave.com.au/products/amd-ryzen-7-9850x3d-8-core-am5-up-to-56ghz-unlocked-cpu-processor-ac94847) | 🟢 in stock |
 | <img src="https://cdn.shopify.com/s/files/1/0708/6633/7923/files/amd_ryzen_7_9850x3d_am5_56ghz_cpu_processor_ac94847_33169.jpg?v=1787795180" width="60"> | **$675** ✅ | CCPU Computers | 2. [AMD RYZEN 7 9850X3D CPU 100-100001973WOF](https://www.ccpu.com.au/product/amd-ryzen-7-9850x3d-cpu-100-100001973wof/) | ⚪ check site |
-| <img src="https://assets.umart.com.au/newsite/images/202601/goods_img/AMD-CPU-AMD-Ryzen-7-9850X3D-8-Core-5-6-GHz-AM5-CPU-Processor-100-100001973WOF-2.jpg" width="60"> | **$679** ✅ | UMart | 3. [100-100001973WOF AMD Ryzen 7 9850X3D 8 Core 5.6 GHz AM5 CPU Proce(In …](https://www.umart.com.au/product/amd-ryzen-7-9850x3d-8-core-5-6-ghz-am5-cpu-processor-100-100001973wof-92287) | 🟢 in stock |
+| <img src="https://cdn.shopify.com/s/files/1/0708/6633/7923/files/amd_ryzen_7_9850x3d_am5_56ghz_cpu_processor_ac94847_33169.jpg?v=1787795180" width="60"> | **$679** ✅ | JW Computers | 3. [AMD Ryzen 7 9850X3D 8 Core Processor](https://www.jw.com.au/product/amd-ryzen-7-9850x3d-8-core-processor) | ⚪ check site |
 | <img src="https://cdn.shopify.com/s/files/1/0708/6633/7923/files/amd_ryzen_7_9850x3d_am5_56ghz_cpu_processor_ac94847_33169.jpg?v=1787795180" width="60"> | **$679** ✅ | PLE Computers | 4. [AMD Ryzen 7 9850X3D 8 Core 16 Thread Up to 5.6GHz AM5 - No HSF Retail…](https://www.ple.com.au/products/681776/amd-ryzen-7-9850x3d-8-core-16-thread-up-to-56ghz-am5-no-hsf-retail-box) | ⚪ check site |
 | <img src="https://assets.msy.com.au/newsite/images/202601/goods_img/AMD-CPU-AMD-Ryzen-7-9850X3D-8-Core-5-6-GHz-AM5-CPU-Processor-100-100001973WOF-2.jpg" width="60"> | **$679** ✅ | MSY | 5. [100-100001973WOF AMD Ryzen 7 9850X3D 8 Core 5.6 GHz AM5 CPU Proce(In …](https://www.msy.com.au/product/amd-ryzen-7-9850x3d-8-core-5-6-ghz-am5-cpu-processor-100-100001973wof-92287) | 🟢 in stock |
 
@@ -202,8 +202,8 @@ Target: **$899**
 |---|---:|---|---|---|
 | <img src="https://cdn.shopify.com/s/files/1/0708/6633/7923/files/amd_ryzen_9_9950x3d_16core_am5_43_ghz_unlocked_cpu_processor_ac82657_58756.jpg?v=1787795178" width="60"> | **$889.20** ✅ | Mwave | 1. [AMD Ryzen 9 9950X3D 16 Core 32 Threads up to 5.7GHz AM5 Unlocked CPU …](https://www.mwave.com.au/products/amd-ryzen-9-9950x3d-16-core-32-threads-up-to-57ghz-am5-unlocked-cpu-processor-ac82657) | 🟢 in stock |
 | <img src="https://cdn.shopify.com/s/files/1/0708/6633/7923/files/amd_ryzen_9_9950x3d_16core_am5_43_ghz_unlocked_cpu_processor_ac82657_58756.jpg?v=1787795178" width="60"> | **$935** | CCPU Computers | 2. [AMD RYZEN 9 9950X3D CPU 100-100000719WOF](https://www.ccpu.com.au/product/amd-ryzen-9-9950x3d-cpu-100-100000719wof/) | ⚪ check site |
-| <img src="https://cdn.shopify.com/s/files/1/0708/6633/7923/files/amd_ryzen_9_9950x3d_16core_am5_43_ghz_unlocked_cpu_processor_ac82657_58756.jpg?v=1787795178" width="60"> | **$937** | JW Computers | 3. [AMD Ryzen 9 9950X3D AM5 16 Core Processor](https://www.jw.com.au/product/amd-ryzen-9-9950x3d-processor) | ⚪ check site |
-| <img src="https://cdn.shopify.com/s/files/1/0708/6633/7923/files/amd_ryzen_9_9950x3d_16core_am5_43_ghz_unlocked_cpu_processor_ac82657_58756.jpg?v=1787795178" width="60"> | **$937** | Scorptec | 4. [[100-100000719WOF] AMD Ryzen 9 9950X3D Desktop Processor](https://www.scorptec.com.au/product/cpu/amd-socket-am5/116832-100-100000719wof) | ⚪ check site |
+| <img src="https://cdn.shopify.com/s/files/1/0708/6633/7923/files/amd_ryzen_9_9950x3d_16core_am5_43_ghz_unlocked_cpu_processor_ac82657_58756.jpg?v=1787795178" width="60"> | **$937** | Scorptec | 3. [[100-100000719WOF] AMD Ryzen 9 9950X3D Desktop Processor](https://www.scorptec.com.au/product/cpu/amd-socket-am5/116832-100-100000719wof) | ⚪ check site |
+| <img src="https://cdn.shopify.com/s/files/1/0708/6633/7923/files/amd_ryzen_9_9950x3d_16core_am5_43_ghz_unlocked_cpu_processor_ac82657_58756.jpg?v=1787795178" width="60"> | **$937** | JW Computers | 4. [AMD Ryzen 9 9950X3D AM5 16 Core Processor](https://www.jw.com.au/product/amd-ryzen-9-9950x3d-processor) | ⚪ check site |
 | <img src="https://cdn.shopify.com/s/files/1/0708/6633/7923/files/amd_ryzen_9_9950x3d_16core_am5_43_ghz_unlocked_cpu_processor_ac82657_58756.jpg?v=1787795178" width="60"> | **$939** | PC Case Gear | 5. [AMD Ryzen 9 9950X3D Processor [100-100000719WOF] [Avail: In Stock]](https://www.pccasegear.com/products/68688/amd-ryzen-9-9950x3d-processor) | 🟢 in stock |
 
 <details>
@@ -226,10 +226,10 @@ Target: **$349**
 | | Price | Store | Product | Stock |
 |---|---:|---|---|---|
 | 💾 | **$359** | Computer & Parts Land | 1. [Team CTCED532G6000HC30DC01 T-CREATE EXPERT DDR5 32GB (16GBx2) 6000MHz…](https://cplonline.com.au/team-ctced532g6000hc30dc01-t-create-expert-ddr5-32gb-16gbx2-6000mhz-cl30-memory.html) | ⚪ check site |
-| <img src="https://assets.umart.com.au/newsite/images/202307/goods_img/Corsair-32GB-2x16GB-CMK32GX5M2B6000C30-Vengeance-6000MHz-CL30-DDR5-RAM-3.jpg" width="60"> | **$689** | UMart | 2. [CMK32GX5M2B6000C30 Corsair Vengeance 32GB (2x16GB) 6000MHz CL30 DDR5 …](https://www.umart.com.au/product/corsair-vengeance-32gb-2x16gb-6000mhz-cl30-ddr5-ram-cmk32gx5m2b6000c30-71933)<br><sub>Also: [$689 MSY](https://www.msy.com.au/product/corsair-vengeance-32gb-2x16gb-6000mhz-cl30-ddr5-ram-cmk32gx5m2b6000c30-71933) · [$799 JW Computers](https://www.jw.com.au/product/klevv-fit-v-32gb-2x16gb-ddr5-6000-cl30-ram-black) · [$839 JW Computers](https://www.jw.com.au/product/klevv-cras-v-rgb-32gb-2x16gb-ddr5-6000-cl30-bk)</sub> | ⚪ check site |
-| <img src="https://assets.umart.com.au/newsite/images/202611/goods_img/KLEVV-32GB-2x16GB-KD5AGU880-60A300H-Bolt-V-6000MHz-CL30-DDR5-RAM-5.jpg" width="60"> | **$699** | UMart | 3. [KD5AGU880-60A300H KLEVV 32GB (2x16GB) Bolt V 6000MHz CL30 DDR5 R(In S…](https://www.umart.com.au/product/klevv-32gb-2x16gb-kd5agu880-60a300h-bolt-v-6000mhz-cl30-ddr5-ram-97133)<br><sub>Also: [$699 MSY](https://www.msy.com.au/product/klevv-32gb-2x16gb-kd5agu880-60a300h-bolt-v-6000mhz-cl30-ddr5-ram-97133) · [$699 PC Case Gear](https://www.pccasegear.com/products/73868/klevv-bolt-v-32gb-2x16gb-6000mhz-cl30-ddr5-black)</sub> | 🟢 in stock |
-| <img src="https://assets.umart.com.au/newsite/images/202307/goods_img/Corsair-32GB-2x16GB-CMK32GX5M2B6000C30-Vengeance-6000MHz-CL30-DDR5-RAM-3.jpg" width="60"> | **$699** | PC Case Gear | 4. [Klevv Fit V 32GB (2x16GB) 6000MHz CL30 DDR5 White [KD5AGU880-60A300F]…](https://www.pccasegear.com/products/72155/klevv-fit-v-32gb-2x16gb-6000mhz-cl30-ddr5-white) | 🟢 in stock |
-| <img src="https://assets.umart.com.au/newsite/images/202307/goods_img/Corsair-32GB-2x16GB-CMK32GX5M2B6000C30-Vengeance-6000MHz-CL30-DDR5-RAM-3.jpg" width="60"> | **$749** | PC Case Gear | 5. [V-COLOR Manta XSky RGB 32GB (2x16GB) 6000Mhz CL30 EXPO DDR5 Black [TM…](https://www.pccasegear.com/products/73983/v-color-manta-xsky-rgb-32gb-2x16gb-6000mhz-cl30-expo-ddr5-black) | 🟢 in stock |
+| <img src="https://assets.msy.com.au/newsite/images/202307/goods_img/Corsair-32GB-2x16GB-CMK32GX5M2B6000C30-Vengeance-6000MHz-CL30-DDR5-RAM-3.jpg" width="60"> | **$689** | MSY | 2. [CMK32GX5M2B6000C30 Corsair Vengeance 32GB (2x16GB) 6000MHz CL30 DDR5 …](https://www.msy.com.au/product/corsair-vengeance-32gb-2x16gb-6000mhz-cl30-ddr5-ram-cmk32gx5m2b6000c30-71933)<br><sub>Also: [$689 UMart](https://www.umart.com.au/product/corsair-vengeance-32gb-2x16gb-6000mhz-cl30-ddr5-ram-cmk32gx5m2b6000c30-71933) · [$799 JW Computers](https://www.jw.com.au/product/klevv-fit-v-32gb-2x16gb-ddr5-6000-cl30-ram-black) · [$839 JW Computers](https://www.jw.com.au/product/klevv-cras-v-rgb-32gb-2x16gb-ddr5-6000-cl30-bk)</sub> | ⚪ check site |
+| <img src="https://assets.msy.com.au/newsite/images/202307/goods_img/Corsair-32GB-2x16GB-CMK32GX5M2B6000C30-Vengeance-6000MHz-CL30-DDR5-RAM-3.jpg" width="60"> | **$699** | PC Case Gear | 3. [Klevv Fit V 32GB (2x16GB) 6000MHz CL30 DDR5 White [KD5AGU880-60A300F]…](https://www.pccasegear.com/products/72155/klevv-fit-v-32gb-2x16gb-6000mhz-cl30-ddr5-white) | 🟢 in stock |
+| <img src="https://assets.msy.com.au/newsite/images/202611/goods_img/KLEVV-32GB-2x16GB-KD5AGU880-60A300H-Bolt-V-6000MHz-CL30-DDR5-RAM-5.jpg" width="60"> | **$699** | MSY | 4. [KD5AGU880-60A300H KLEVV 32GB (2x16GB) Bolt V 6000MHz CL30 DDR5 R(In S…](https://www.msy.com.au/product/klevv-32gb-2x16gb-kd5agu880-60a300h-bolt-v-6000mhz-cl30-ddr5-ram-97133)<br><sub>Also: [$699 UMart](https://www.umart.com.au/product/klevv-32gb-2x16gb-kd5agu880-60a300h-bolt-v-6000mhz-cl30-ddr5-ram-97133) · [$699 PC Case Gear](https://www.pccasegear.com/products/73868/klevv-bolt-v-32gb-2x16gb-6000mhz-cl30-ddr5-black)</sub> | 🟢 in stock |
+| <img src="https://assets.msy.com.au/newsite/images/202307/goods_img/Corsair-32GB-2x16GB-CMK32GX5M2B6000C30-Vengeance-6000MHz-CL30-DDR5-RAM-3.jpg" width="60"> | **$749** | PC Case Gear | 5. [V-COLOR Manta XSky RGB 32GB (2x16GB) 6000Mhz CL30 EXPO DDR5 White [TM…](https://www.pccasegear.com/products/74161/v-color-manta-xsky-rgb-32gb-2x16gb-6000mhz-cl30-expo-ddr5-white) | 🟢 in stock |
 
 <details>
 <summary>OzBargain deal history, last 12 months (4)</summary>
@@ -249,10 +249,10 @@ Target: **$899**
 | | Price | Store | Product | Stock |
 |---|---:|---|---|---|
 | 💾 | **$959** | Computer & Parts Land | 1. [G.Skill F5-6000J3040G32GX2-RS5K Ripjaws S5 64GB (2x 32GB) DDR5 6000MH…](https://cplonline.com.au/g-skill-f5-6000j3040g32gx2-rs5k-ripjaws-s5-64gb-2x-32gb-ddr5-6000mhz-cl30-desktop-memory-black.html) | ⚪ check site |
-| 💾 | **$1,799** | Scorptec | 2. [[SP064GXLWU60AFDH] Silicon Power XPOWER Zenith RGB White 64GB (2x32GB…](https://www.scorptec.com.au/product/memory/ddr5-desktop-memory/129716-sp064gxlwu60afdh) | ⚪ check site |
-| 💾 | **$1,799** | Scorptec | 3. [[SP064GXLWU60AFDF] Silicon Power XPOWER Zenith RGB 64GB (2x32GB) 6000…](https://www.scorptec.com.au/product/memory/ddr5-desktop-memory/129715-sp064gxlwu60afdf) | ⚪ check site |
-| 💾 | **$1,899** | PC Case Gear | 4. [Klevv Cras V RGB 64GB (2x32GB) 6000MHz CL30 DDR5 Black [KD5BGUA80-60A…](https://www.pccasegear.com/products/71063/klevv-cras-v-rgb-64gb-2x32gb-6000mhz-cl30-ddr5-black) | 🟢 in stock |
-| 💾 | **$1,899** | PC Case Gear | 5. [Klevv Cras V RGB 64GB (2x32GB) 6000MHz CL30 DDR5 White [KD5BGUA80-60A…](https://www.pccasegear.com/products/71061/klevv-cras-v-rgb-64gb-2x32gb-6000mhz-cl30-ddr5-white) | 🟢 in stock |
+| 💾 | **$1,799** | Scorptec | 2. [[SP064GXLWU60AFDF] Silicon Power XPOWER Zenith RGB 64GB (2x32GB) 6000…](https://www.scorptec.com.au/product/memory/ddr5-desktop-memory/129715-sp064gxlwu60afdf) | ⚪ check site |
+| 💾 | **$1,799** | Scorptec | 3. [[SP064GXLWU60AFDH] Silicon Power XPOWER Zenith RGB White 64GB (2x32GB…](https://www.scorptec.com.au/product/memory/ddr5-desktop-memory/129716-sp064gxlwu60afdh) | ⚪ check site |
+| 💾 | **$1,899** | PC Case Gear | 4. [Klevv Cras V RGB 64GB (2x32GB) 6000MHz CL30 DDR5 White [KD5BGUA80-60A…](https://www.pccasegear.com/products/71061/klevv-cras-v-rgb-64gb-2x32gb-6000mhz-cl30-ddr5-white) | 🟢 in stock |
+| 💾 | **$1,899** | PC Case Gear | 5. [Klevv Cras V RGB 64GB (2x32GB) 6000MHz CL30 DDR5 Black [KD5BGUA80-60A…](https://www.pccasegear.com/products/71063/klevv-cras-v-rgb-64gb-2x32gb-6000mhz-cl30-ddr5-black) | 🟢 in stock |
 
 <details>
 <summary>OzBargain deal history, last 12 months (1)</summary>
@@ -273,15 +273,15 @@ Target: **$219**
 | 🗄️ | **$226.70** | Computer & Parts Land | 1. [MSI SPATIUM M470 PRO 2TB PCIe 4.0 NVMe M.2 2280 SSD](https://cplonline.com.au/msi-spatium-m470-pro-2tb-pcie-4-0-nvme-m-2-2280-ssd.html) | ⚪ check site |
 | 🗄️ | **$259** | Computer & Parts Land | 2. [HP 8U2N5AA# FX700 2TB PCIe Gen 4x4 NVMe M.2 2280 SSD](https://cplonline.com.au/hp-8u2n5aa-fx700-2tb-pcie-gen-4x4-nvme-m-2-2280-ssd.html) | ⚪ check site |
 | 🗄️ | **$299** | Scorptec | 3. [[BL.9BWWA.121] Biwin Acer FA100 2TB M.2 2280 NVMe 1.4 PCIe 3.0 SSD](https://www.scorptec.com.au/product/hard-drives-and-ssds/solid-state-drives--ssd/130249-bl.9bwwa.121) | ⚪ check site |
-| <img src="https://assets.umart.com.au/newsite/images/202508/goods_img/SSD-Hard-Drives-Transcend-2TB-TS2TMTE260S-NVMe-PCIe-Gen5-M-2-2280-SSD-5.jpg" width="60"> | **$329** | UMart | 4. [TS2TMTE260S Transcend 2TB NVMe PCIe Gen5 M.2 2280 SSD](https://www.umart.com.au/product/transcend-2tb-ts2tmte260s-nvme-pcie-gen5-m-2-2280-ssd-85961)<br><sub>Also: [$329 MSY](https://www.msy.com.au/product/transcend-2tb-ts2tmte260s-nvme-pcie-gen5-m-2-2280-ssd-85961)</sub> | ⚪ check site |
-| <img src="https://assets.umart.com.au/newsite/images/202506/goods_img/SSD-Hard-Drives-Gigabyte-2TB-AG4732TB-Aorus-PCIe-4-0-NVMe-M-2-2280-SSD-with-Heatsink-6.jpg" width="60"> | **$329** | UMart | 5. [AG4732TB Gigabyte 2TB Aorus PCIe 4.0 NVMe M.2 2280 SSD with Heatsink](https://www.umart.com.au/product/gigabyte-2tb-ag4732tb-aorus-pcie-4-0-nvme-m-2-2280-ssd-with-heatsink-84128)<br><sub>Also: [$329 MSY](https://www.msy.com.au/product/gigabyte-2tb-ag4732tb-aorus-pcie-4-0-nvme-m-2-2280-ssd-with-heatsink-84128)</sub> | ⚪ check site |
+| 🗄️ | **$329** | Scorptec | 4. [[LNQ7A1X002T-HNNNU] Lexar NQ7A1 2TB M.2 2280 NVMe PCIe 4.0 SSD](https://www.scorptec.com.au/product/hard-drives-and-ssds/solid-state-drives--ssd/131075-lnq7a1x002t-hnnnu) | ⚪ check site |
+| <img src="https://assets.umart.com.au/newsite/images/202508/goods_img/SSD-Hard-Drives-Transcend-2TB-TS2TMTE260S-NVMe-PCIe-Gen5-M-2-2280-SSD-5.jpg" width="60"> | **$329** | UMart | 5. [TS2TMTE260S Transcend 2TB NVMe PCIe Gen5 M.2 2280 SSD](https://www.umart.com.au/product/transcend-2tb-ts2tmte260s-nvme-pcie-gen5-m-2-2280-ssd-85961)<br><sub>Also: [$329 MSY](https://www.msy.com.au/product/transcend-2tb-ts2tmte260s-nvme-pcie-gen5-m-2-2280-ssd-85961)</sub> | ⚪ check site |
 
 **🔥 OzBargain deals (last 30 days):**
 
-- 24 Dec · 👍 52 · [Lexar NQ7A1 2TB M.2 2280 NVMe PCIe 4.0 SSD $329 Delivered/C&C @ Scorptec](https://www.ozbargain.com.au/node/990317)
+- 24 Dec · 👍 66 · [Lexar NQ7A1 2TB M.2 2280 NVMe PCIe 4.0 SSD $329 Delivered/C&C @ Scorptec](https://www.ozbargain.com.au/node/990317)
 
 <details>
-<summary>OzBargain deal history, last 12 months (34)</summary>
+<summary>OzBargain deal history, last 12 months (33)</summary>
 
 - 24 Dec · $329 · Scorptec · [Lexar NQ7A1 2TB M.2 2280 NVMe PCIe 4.0 SSD $329 Delivered/C&C @ Scorptec](https://www.ozbargain.com.au/node/990317)
 - 29 Nov · $369 · MSY · [Team 2TB MP44Q M.2 2280 NVMe PCIe 4.0 SSD $369 + Delivery ($0 C&C) @ MSY](https://www.ozbargain.com.au/node/986378) (expired)
@@ -316,7 +316,6 @@ Target: **$219**
 - 26 Dec · $259.18 · Amazon US va AU · [Crucial P510 2TB PCIe Gen5 NVMe 2280 M.2 SSD $259.18 Delivered @ Amazon US va AU](https://www.ozbargain.com.au/node/941883) (expired)
 - 26 Dec · $372.32 · Amazon UK via AU · [2TB Samsung 9100 PRO M.2 NVMe PCIe 5.0 SSD $372.32 Delivered @ Amazon UK via AU](https://www.ozbargain.com.au/node/941929) (expired)
 - 26 Dec · $226.85 · Amazon US va AU · [Crucial P310 2TB 2280 PCIe Gen4 NVMe M.2 SSD $226.85 Delivered @ Amazon US va AU](https://www.ozbargain.com.au/node/941951) (expired)
-- 25 Dec · $268.70 · Amazon.com.au · [Crucial T700 2TB PCIe Gen 5 NVMe SSD with Heataink $268.70 Delivered @ Amazon.com.au](https://www.ozbargain.com.au/node/941715) (expired)
 
 </details>
 
@@ -328,9 +327,9 @@ Target: **$429**
 | | Price | Store | Product | Stock |
 |---|---:|---|---|---|
 | 🗄️ | **$449** | Computer & Parts Land | 1. [HP 8U2N7AA# FX700 4TB PCIe Gen 4x4 NVMe M.2 2280 SSD](https://cplonline.com.au/hp-8u2n7aa-fx700-4tb-pcie-gen-4x4-nvme-m-2-2280-ssd.html) | ⚪ check site |
-| <img src="https://assets.umart.com.au/newsite/images/202411/goods_img/SSD-Hard-Drives-KLEVV-4TB-CRAS-C910-K04TBM2SP0-C91-PCIe-4-0-NVMe-M-2-2280-SSD-4.jpg" width="60"> | **$549** | UMart | 2. [K04TBM2SP0-C91 KLEVV 4TB CRAS C910 PCIe 4.0 NVMe M.2 2280 SSD(In Stoc…](https://www.umart.com.au/product/klevv-4tb-cras-c910-k04tbm2sp0-c91-pcie-4-0-nvme-m-2-2280-ssd-80369)<br><sub>Also: [$549 MSY](https://www.msy.com.au/product/klevv-4tb-cras-c910-k04tbm2sp0-c91-pcie-4-0-nvme-m-2-2280-ssd-80369)</sub> | 🟢 in stock |
+| <img src="https://assets.msy.com.au/newsite/images/202411/goods_img/SSD-Hard-Drives-KLEVV-4TB-CRAS-C910-K04TBM2SP0-C91-PCIe-4-0-NVMe-M-2-2280-SSD-4.jpg" width="60"> | **$549** | MSY | 2. [K04TBM2SP0-C91 KLEVV 4TB CRAS C910 PCIe 4.0 NVMe M.2 2280 SSD(In Stoc…](https://www.msy.com.au/product/klevv-4tb-cras-c910-k04tbm2sp0-c91-pcie-4-0-nvme-m-2-2280-ssd-80369)<br><sub>Also: [$549 UMart](https://www.umart.com.au/product/klevv-4tb-cras-c910-k04tbm2sp0-c91-pcie-4-0-nvme-m-2-2280-ssd-80369)</sub> | 🟢 in stock |
 | 🗄️ | **$599** | Computer & Parts Land | 3. [MSI SPATIUM M461 4TB PCIe 4.0 NVMe M.2 SSD](https://cplonline.com.au/msi-spatium-m461-4tb-pcie-4-0-nvme-m-2-ssd.html) | ⚪ check site |
-| <img src="https://assets.umart.com.au/newsite/images/202606/goods_img/SSD-Hard-Drives-KLEVV-4TB-K04TBM2SP0-10G-CRAS-C910G-PCIe-4-0-NVMe-M-2-2280-SSD-11.jpg" width="60"> | **$719** | UMart | 4. [K04TBM2SP0-10G KLEVV 4TB CRAS C910G PCIe 4.0 NVMe M.2 2280 SSD(In Sto…](https://www.umart.com.au/product/klevv-4tb-k04tbm2sp0-10g-cras-c910g-pcie-4-0-nvme-m-2-2280-ssd-94494)<br><sub>Also: [$719 MSY](https://www.msy.com.au/product/klevv-4tb-k04tbm2sp0-10g-cras-c910g-pcie-4-0-nvme-m-2-2280-ssd-94494)</sub> | 🟢 in stock |
+| <img src="https://assets.msy.com.au/newsite/images/202606/goods_img/SSD-Hard-Drives-KLEVV-4TB-K04TBM2SP0-10G-CRAS-C910G-PCIe-4-0-NVMe-M-2-2280-SSD-11.jpg" width="60"> | **$719** | MSY | 4. [K04TBM2SP0-10G KLEVV 4TB CRAS C910G PCIe 4.0 NVMe M.2 2280 SSD(In Sto…](https://www.msy.com.au/product/klevv-4tb-k04tbm2sp0-10g-cras-c910g-pcie-4-0-nvme-m-2-2280-ssd-94494)<br><sub>Also: [$719 UMart](https://www.umart.com.au/product/klevv-4tb-k04tbm2sp0-10g-cras-c910g-pcie-4-0-nvme-m-2-2280-ssd-94494)</sub> | 🟢 in stock |
 | 🗄️ | **$769** | Computer & Parts Land | 5. [Crucial CT4000T700SSD3 T700 4TB PCIe Gen5 x4 NVMe 2.0 M.2 SSD](https://cplonline.com.au/crucial-ct4000t700ssd3-t700-4tb-pcie-gen5-x4-nvme-2-0-m-2-ssd.html) | ⚪ check site |
 
 **🔥 OzBargain deals (last 30 days):**
