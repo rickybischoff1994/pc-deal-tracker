@@ -34,7 +34,7 @@
 <line x1="66" y1="62" x2="66" y2="224" stroke="#1f2328"/>
 <line x1="66" y1="143.8" x2="696" y2="143.8" stroke="#cf222e" stroke-width="1.5" stroke-dasharray="6 4"/>
 <text x="72" y="138.8" font-size="11" font-weight="700" text-anchor="start" fill="#cf222e" stroke="#ffffff" stroke-width="3" paint-order="stroke">Target $699</text>
-<polyline points="70.5,110.6 77.8,110.6 90.3,110.6 98.0,110.6 111.7,110.6 119.3,110.6 136.8,110.6 165.1,110.6 190.2,110.6 210.2,110.6 224.4,110.6 237.8,110.6 245.1,110.6 258.7,110.6 266.3,110.6 284.1,110.6 303.6,160.0 311.1,160.0 327.0,160.0 350.3,163.2 371.2,163.2 391.1,163.2 411.9,163.2 437.9,187.5 456.7,187.5 469.9,187.5 475.4,187.5 487.8,187.5 495.6,187.5 508.7,187.5 516.5,187.5 529.0,187.5 536.7,187.5 550.3,187.5 558.3,187.5 574.7,187.5 581.2,187.5 593.8,187.5 601.3,187.5 614.5,187.5 622.4,187.5 635.5,187.5 643.3,187.5 656.5,187.5 664.3,187.5 676.6,187.5" fill="none" stroke="#0969da" stroke-width="2"/>
+<polyline points="70.5,110.6 77.8,110.6 90.3,110.6 98.0,110.6 111.7,110.6 119.3,110.6 136.8,110.6 165.1,110.6 190.2,110.6 210.2,110.6 224.4,110.6 237.8,110.6 245.1,110.6 258.7,110.6 266.3,110.6 284.1,110.6 303.6,160.0 311.1,160.0 327.0,160.0 350.3,163.2 371.2,163.2 391.1,163.2 411.9,163.2 437.9,187.5 456.7,187.5 469.9,187.5 475.4,187.5 487.8,187.5 495.6,187.5 508.7,187.5 516.5,187.5 529.0,187.5 536.7,187.5 550.3,187.5 558.3,187.5 574.7,187.5 581.2,187.5 593.8,187.5 601.3,187.5 614.5,187.5 622.4,187.5 635.5,187.5 643.3,187.5 656.5,187.5 664.3,187.5 676.6,187.5 684.6,187.5" fill="none" stroke="#0969da" stroke-width="2"/>
 <circle cx="70.5" cy="110.6" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-28 05:09: $740 at CCPU Computers</title></circle>
 <circle cx="77.8" cy="110.6" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-28 13:30: $740 at CCPU Computers</title></circle>
 <circle cx="90.3" cy="110.6" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-29 03:47: $740 at CCPU Computers</title></circle>
@@ -81,4 +81,5 @@
 <circle cx="656.5" cy="187.5" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-26 02:49: $645.05 at Mwave</title></circle>
 <circle cx="664.3" cy="187.5" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-26 11:43: $645.05 at Mwave</title></circle>
 <circle cx="676.6" cy="187.5" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-27 01:52: $645.05 at Mwave</title></circle>
+<circle cx="684.6" cy="187.5" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-27 11:00: $645.05 at Mwave</title></circle>
 </svg>
