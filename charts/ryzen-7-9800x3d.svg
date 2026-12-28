@@ -23,67 +23,66 @@
 <line x1="66" y1="62.0" x2="696" y2="62.0" stroke="#d0d7de"/>
 <text x="58" y="66.0" font-size="11" text-anchor="end" fill="#1f2328">$640</text>
 <line x1="685.5" y1="224" x2="685.5" y2="228" stroke="#1f2328"/>
-<text x="685.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">28 Dec</text>
+<text x="685.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">29 Dec</text>
 <line x1="580.5" y1="224" x2="580.5" y2="228" stroke="#1f2328"/>
-<text x="580.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">23 Dec</text>
+<text x="580.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">24 Dec</text>
 <line x1="475.5" y1="224" x2="475.5" y2="228" stroke="#1f2328"/>
-<text x="475.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">18 Dec</text>
+<text x="475.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">19 Dec</text>
 <line x1="370.5" y1="224" x2="370.5" y2="228" stroke="#1f2328"/>
-<text x="370.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">13 Dec</text>
+<text x="370.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">14 Dec</text>
 <line x1="265.5" y1="224" x2="265.5" y2="228" stroke="#1f2328"/>
-<text x="265.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">8 Dec</text>
+<text x="265.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">9 Dec</text>
 <line x1="160.5" y1="224" x2="160.5" y2="228" stroke="#1f2328"/>
-<text x="160.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">3 Dec</text>
+<text x="160.5" y="242" font-size="11" text-anchor="middle" fill="#1f2328">4 Dec</text>
 <line x1="66" y1="224" x2="696" y2="224" stroke="#1f2328"/>
 <line x1="66" y1="62" x2="66" y2="224" stroke="#1f2328"/>
 <line x1="66" y1="184.8" x2="696" y2="184.8" stroke="#cf222e" stroke-width="1.5" stroke-dasharray="6 4"/>
 <text x="72" y="179.8" font-size="11" font-weight="700" text-anchor="start" fill="#cf222e" stroke="#ffffff" stroke-width="3" paint-order="stroke">Target $549</text>
-<polyline points="69.3,117.3 77.0,117.3 90.7,117.3 98.3,117.3 115.8,117.3 144.1,117.3 169.2,117.3 189.2,117.3 203.4,117.3 216.8,117.3 224.1,103.8 237.7,103.8 245.3,103.8 263.1,103.8 282.6,103.8 290.1,103.8 306.0,117.3 329.3,122.8 350.2,122.8 370.1,122.8 390.9,122.8 416.9,122.8 435.7,122.8 448.9,122.8 454.4,122.8 466.8,122.8 474.6,122.8 487.7,122.8 495.5,122.8 508.0,122.8 515.7,122.8 529.3,122.8 537.3,122.8 553.7,122.8 560.2,122.8 572.8,122.8 580.3,122.8 593.5,122.8 601.4,122.8 614.5,122.8 622.3,122.8 635.5,122.8 643.3,122.8 655.6,122.8 663.6,122.8 677.3,122.8 685.2,122.8" fill="none" stroke="#0969da" stroke-width="2"/>
-<circle cx="69.3" cy="117.3" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-29 03:47: $599 at Computer Alliance</title></circle>
-<circle cx="77.0" cy="117.3" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-29 12:36: $599 at Computer Alliance</title></circle>
-<circle cx="90.7" cy="117.3" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-30 04:15: $599 at Computer Alliance</title></circle>
-<circle cx="98.3" cy="117.3" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-30 12:55: $599 at Computer Alliance</title></circle>
-<circle cx="115.8" cy="117.3" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-01 08:52: $599 at Centre Com</title></circle>
-<circle cx="144.1" cy="117.3" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-02 17:14: $599 at Computer Alliance</title></circle>
-<circle cx="169.2" cy="117.3" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-03 22:00: $599 at Computer Alliance</title></circle>
-<circle cx="189.2" cy="117.3" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-04 20:48: $599 at Computer Alliance</title></circle>
-<circle cx="203.4" cy="117.3" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-05 13:02: $599 at Computer Alliance</title></circle>
-<circle cx="216.8" cy="117.3" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-06 04:23: $599 at Computer Alliance</title></circle>
-<circle cx="224.1" cy="103.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-06 12:42: $609 at Scorptec</title></circle>
-<circle cx="237.7" cy="103.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-07 04:12: $609 at UMart</title></circle>
-<circle cx="245.3" cy="103.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-07 12:52: $609 at Scorptec</title></circle>
-<circle cx="263.1" cy="103.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-08 09:14: $609 at UMart</title></circle>
-<circle cx="282.6" cy="103.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-09 07:32: $609 at PC Case Gear</title></circle>
-<circle cx="290.1" cy="103.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-09 16:06: $609 at PC Case Gear</title></circle>
-<circle cx="306.0" cy="117.3" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-10 10:20: $599 at UMart</title></circle>
-<circle cx="329.3" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-11 12:52: $595 at CCPU Computers</title></circle>
-<circle cx="350.2" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-12 12:48: $595 at CCPU Computers</title></circle>
-<circle cx="370.1" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-13 11:32: $595 at CCPU Computers</title></circle>
-<circle cx="390.9" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-14 11:19: $595 at CCPU Computers</title></circle>
-<circle cx="416.9" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-15 17:00: $595 at CCPU Computers</title></circle>
-<circle cx="435.7" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-16 14:30: $595 at CCPU Computers</title></circle>
-<circle cx="448.9" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-17 05:37: $595 at CCPU Computers</title></circle>
-<circle cx="454.4" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-17 11:54: $595 at CCPU Computers</title></circle>
-<circle cx="466.8" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-18 02:01: $595 at CCPU Computers</title></circle>
-<circle cx="474.6" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-18 10:58: $595 at CCPU Computers</title></circle>
-<circle cx="487.7" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-19 01:56: $595 at CCPU Computers</title></circle>
-<circle cx="495.5" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-19 10:52: $595 at CCPU Computers</title></circle>
-<circle cx="508.0" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-20 01:09: $595 at CCPU Computers</title></circle>
-<circle cx="515.7" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-20 09:59: $595 at CCPU Computers</title></circle>
-<circle cx="529.3" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-21 01:26: $595 at CCPU Computers</title></circle>
-<circle cx="537.3" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-21 10:41: $595 at CCPU Computers</title></circle>
-<circle cx="553.7" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-22 05:24: $595 at CCPU Computers</title></circle>
-<circle cx="560.2" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-22 12:51: $595 at CCPU Computers</title></circle>
-<circle cx="572.8" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-23 03:12: $595 at CCPU Computers</title></circle>
-<circle cx="580.3" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-23 11:43: $595 at CCPU Computers</title></circle>
-<circle cx="593.5" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-24 02:50: $595 at CCPU Computers</title></circle>
-<circle cx="601.4" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-24 11:50: $595 at CCPU Computers</title></circle>
-<circle cx="614.5" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-25 02:49: $595 at CCPU Computers</title></circle>
-<circle cx="622.3" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-25 11:44: $595 at CCPU Computers</title></circle>
-<circle cx="635.5" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-26 02:49: $595 at CCPU Computers</title></circle>
-<circle cx="643.3" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-26 11:43: $595 at CCPU Computers</title></circle>
-<circle cx="655.6" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-27 01:52: $595 at CCPU Computers</title></circle>
-<circle cx="663.6" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-27 11:00: $595 at CCPU Computers</title></circle>
-<circle cx="677.3" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-28 02:35: $595 at CCPU Computers</title></circle>
-<circle cx="685.2" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-28 11:39: $595 at CCPU Computers</title></circle>
+<polyline points="69.7,117.3 77.3,117.3 94.8,117.3 123.1,117.3 148.2,117.3 168.2,117.3 182.4,117.3 195.8,117.3 203.1,103.8 216.7,103.8 224.3,103.8 242.1,103.8 261.6,103.8 269.1,103.8 285.0,117.3 308.3,122.8 329.2,122.8 349.1,122.8 369.9,122.8 395.9,122.8 414.7,122.8 427.9,122.8 433.4,122.8 445.8,122.8 453.6,122.8 466.7,122.8 474.5,122.8 487.0,122.8 494.7,122.8 508.3,122.8 516.3,122.8 532.7,122.8 539.2,122.8 551.8,122.8 559.3,122.8 572.5,122.8 580.4,122.8 593.5,122.8 601.3,122.8 614.5,122.8 622.3,122.8 634.6,122.8 642.6,122.8 656.3,122.8 664.2,122.8 680.5,122.8" fill="none" stroke="#0969da" stroke-width="2"/>
+<circle cx="69.7" cy="117.3" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-30 04:15: $599 at Computer Alliance</title></circle>
+<circle cx="77.3" cy="117.3" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-30 12:55: $599 at Computer Alliance</title></circle>
+<circle cx="94.8" cy="117.3" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-01 08:52: $599 at Centre Com</title></circle>
+<circle cx="123.1" cy="117.3" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-02 17:14: $599 at Computer Alliance</title></circle>
+<circle cx="148.2" cy="117.3" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-03 22:00: $599 at Computer Alliance</title></circle>
+<circle cx="168.2" cy="117.3" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-04 20:48: $599 at Computer Alliance</title></circle>
+<circle cx="182.4" cy="117.3" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-05 13:02: $599 at Computer Alliance</title></circle>
+<circle cx="195.8" cy="117.3" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-06 04:23: $599 at Computer Alliance</title></circle>
+<circle cx="203.1" cy="103.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-06 12:42: $609 at Scorptec</title></circle>
+<circle cx="216.7" cy="103.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-07 04:12: $609 at UMart</title></circle>
+<circle cx="224.3" cy="103.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-07 12:52: $609 at Scorptec</title></circle>
+<circle cx="242.1" cy="103.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-08 09:14: $609 at UMart</title></circle>
+<circle cx="261.6" cy="103.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-09 07:32: $609 at PC Case Gear</title></circle>
+<circle cx="269.1" cy="103.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-09 16:06: $609 at PC Case Gear</title></circle>
+<circle cx="285.0" cy="117.3" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-10 10:20: $599 at UMart</title></circle>
+<circle cx="308.3" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-11 12:52: $595 at CCPU Computers</title></circle>
+<circle cx="329.2" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-12 12:48: $595 at CCPU Computers</title></circle>
+<circle cx="349.1" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-13 11:32: $595 at CCPU Computers</title></circle>
+<circle cx="369.9" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-14 11:19: $595 at CCPU Computers</title></circle>
+<circle cx="395.9" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-15 17:00: $595 at CCPU Computers</title></circle>
+<circle cx="414.7" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-16 14:30: $595 at CCPU Computers</title></circle>
+<circle cx="427.9" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-17 05:37: $595 at CCPU Computers</title></circle>
+<circle cx="433.4" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-17 11:54: $595 at CCPU Computers</title></circle>
+<circle cx="445.8" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-18 02:01: $595 at CCPU Computers</title></circle>
+<circle cx="453.6" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-18 10:58: $595 at CCPU Computers</title></circle>
+<circle cx="466.7" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-19 01:56: $595 at CCPU Computers</title></circle>
+<circle cx="474.5" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-19 10:52: $595 at CCPU Computers</title></circle>
+<circle cx="487.0" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-20 01:09: $595 at CCPU Computers</title></circle>
+<circle cx="494.7" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-20 09:59: $595 at CCPU Computers</title></circle>
+<circle cx="508.3" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-21 01:26: $595 at CCPU Computers</title></circle>
+<circle cx="516.3" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-21 10:41: $595 at CCPU Computers</title></circle>
+<circle cx="532.7" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-22 05:24: $595 at CCPU Computers</title></circle>
+<circle cx="539.2" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-22 12:51: $595 at CCPU Computers</title></circle>
+<circle cx="551.8" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-23 03:12: $595 at CCPU Computers</title></circle>
+<circle cx="559.3" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-23 11:43: $595 at CCPU Computers</title></circle>
+<circle cx="572.5" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-24 02:50: $595 at CCPU Computers</title></circle>
+<circle cx="580.4" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-24 11:50: $595 at CCPU Computers</title></circle>
+<circle cx="593.5" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-25 02:49: $595 at CCPU Computers</title></circle>
+<circle cx="601.3" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-25 11:44: $595 at CCPU Computers</title></circle>
+<circle cx="614.5" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-26 02:49: $595 at CCPU Computers</title></circle>
+<circle cx="622.3" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-26 11:43: $595 at CCPU Computers</title></circle>
+<circle cx="634.6" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-27 01:52: $595 at CCPU Computers</title></circle>
+<circle cx="642.6" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-27 11:00: $595 at CCPU Computers</title></circle>
+<circle cx="656.3" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-28 02:35: $595 at CCPU Computers</title></circle>
+<circle cx="664.2" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-28 11:39: $595 at CCPU Computers</title></circle>
+<circle cx="680.5" cy="122.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-29 06:17: $595 at CCPU Computers</title></circle>
 </svg>
