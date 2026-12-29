@@ -34,7 +34,7 @@
 <line x1="66" y1="62" x2="66" y2="224" stroke="#1f2328"/>
 <line x1="66" y1="175.8" x2="696" y2="175.8" stroke="#cf222e" stroke-width="1.5" stroke-dasharray="6 4"/>
 <text x="72" y="170.8" font-size="11" font-weight="700" text-anchor="start" fill="#cf222e" stroke="#ffffff" stroke-width="3" paint-order="stroke">Target $219</text>
-<polyline points="69.7,172.7 77.3,172.7 94.8,172.7 123.1,172.7 148.2,172.7 168.2,172.7 182.4,172.7 195.8,172.7 203.1,172.7 216.7,172.7 224.3,172.7 242.1,172.7 261.6,172.7 269.1,172.7 285.0,172.7 308.3,172.7 329.2,172.7 349.1,172.7 369.9,172.7 395.9,172.7 414.7,172.7 427.9,172.7 433.4,172.7 445.8,172.7 453.6,172.7 466.7,172.7 474.5,172.7 487.0,172.7 494.7,172.7 508.3,172.7 516.3,172.7 532.7,172.7 539.2,172.7 551.8,172.7 559.3,172.7 572.5,172.7 580.4,172.7 593.5,172.7 601.3,172.7 614.5,172.7 622.3,172.7 634.6,172.7 642.6,172.7 656.3,172.7 664.2,172.7 680.5,172.7" fill="none" stroke="#0969da" stroke-width="2"/>
+<polyline points="69.7,172.7 77.3,172.7 94.8,172.7 123.1,172.7 148.2,172.7 168.2,172.7 182.4,172.7 195.8,172.7 203.1,172.7 216.7,172.7 224.3,172.7 242.1,172.7 261.6,172.7 269.1,172.7 285.0,172.7 308.3,172.7 329.2,172.7 349.1,172.7 369.9,172.7 395.9,172.7 414.7,172.7 427.9,172.7 433.4,172.7 445.8,172.7 453.6,172.7 466.7,172.7 474.5,172.7 487.0,172.7 494.7,172.7 508.3,172.7 516.3,172.7 532.7,172.7 539.2,172.7 551.8,172.7 559.3,172.7 572.5,172.7 580.4,172.7 593.5,172.7 601.3,172.7 614.5,172.7 622.3,172.7 634.6,172.7 642.6,172.7 656.3,172.7 664.2,172.7 680.5,172.7 687.2,172.7" fill="none" stroke="#0969da" stroke-width="2"/>
 <circle cx="69.7" cy="172.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-30 04:15: $226.70 at Computer &amp; Parts Land</title></circle>
 <circle cx="77.3" cy="172.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-11-30 12:55: $226.70 at Computer &amp; Parts Land</title></circle>
 <circle cx="94.8" cy="172.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-01 08:52: $226.70 at Computer &amp; Parts Land</title></circle>
@@ -81,6 +81,7 @@
 <circle cx="656.3" cy="172.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-28 02:35: $226.70 at Computer &amp; Parts Land</title></circle>
 <circle cx="664.2" cy="172.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-28 11:39: $226.70 at Computer &amp; Parts Land</title></circle>
 <circle cx="680.5" cy="172.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-29 06:17: $226.70 at Computer &amp; Parts Land</title></circle>
+<circle cx="687.2" cy="172.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-29 13:58: $226.70 at Computer &amp; Parts Land</title></circle>
 <path d="M580.5 125.3 l6 6 l-6 6 l-6 -6 z" fill="#c2410c" stroke="#ffffff" stroke-width="1"><title>OzBargain 2026-12-24: $329 - Lexar NQ7A1 2TB M.2 2280 NVMe PCIe 4.0 SSD $329 Delivered/C&amp;C @ Scorptec</title></path>
 <path d="M664.5 84.1 l6 6 l-6 6 l-6 -6 z" fill="#c2410c" stroke="#ffffff" stroke-width="1"><title>OzBargain 2026-12-28: $430.50 - Crucial T705 2TB Gen5 M.2 NVMe SSD $430.50 Delivered @ Amazon Germany via Amazon AU (expired)</title></path>
 </svg>
