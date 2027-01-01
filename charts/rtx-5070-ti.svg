@@ -38,7 +38,7 @@
 <line x1="66" y1="62" x2="66" y2="224" stroke="#1f2328"/>
 <line x1="66" y1="197.1" x2="696" y2="197.1" stroke="#cf222e" stroke-width="1.5" stroke-dasharray="6 4"/>
 <text x="72" y="192.1" font-size="11" font-weight="700" text-anchor="start" fill="#cf222e" stroke="#ffffff" stroke-width="3" paint-order="stroke">Target $1,199</text>
-<polyline points="85.2,102.6 105.2,116.1 119.4,116.1 132.8,116.1 140.1,116.1 153.7,116.1 161.3,116.1 179.1,103.8 198.6,103.8 206.1,103.8 222.0,103.8 245.3,99.8 266.2,91.8 286.1,91.8 306.9,91.8 332.9,90.4 351.7,90.4 364.9,90.4 370.4,90.4 382.8,90.4 390.6,90.4 403.7,90.4 411.5,90.4 424.0,90.4 431.7,90.4 445.3,90.4 453.3,90.4 469.7,90.4 476.2,90.4 488.8,90.4 496.3,90.4 509.5,90.4 517.4,90.4 530.5,90.4 538.3,90.4 551.5,90.4 559.3,90.4 571.6,90.4 579.6,90.4 593.3,90.4 601.2,90.4 617.5,90.4 624.2,90.4 636.1,90.4 643.7,90.4 656.8,90.4 664.4,90.4 678.0,90.4" fill="none" stroke="#0969da" stroke-width="2"/>
+<polyline points="85.2,102.6 105.2,116.1 119.4,116.1 132.8,116.1 140.1,116.1 153.7,116.1 161.3,116.1 179.1,103.8 198.6,103.8 206.1,103.8 222.0,103.8 245.3,99.8 266.2,91.8 286.1,91.8 306.9,91.8 332.9,90.4 351.7,90.4 364.9,90.4 370.4,90.4 382.8,90.4 390.6,90.4 403.7,90.4 411.5,90.4 424.0,90.4 431.7,90.4 445.3,90.4 453.3,90.4 469.7,90.4 476.2,90.4 488.8,90.4 496.3,90.4 509.5,90.4 517.4,90.4 530.5,90.4 538.3,90.4 551.5,90.4 559.3,90.4 571.6,90.4 579.6,90.4 593.3,90.4 601.2,90.4 617.5,90.4 624.2,90.4 636.1,90.4 643.7,90.4 656.8,90.4 664.4,90.4 678.0,90.4 685.6,116.1" fill="none" stroke="#0969da" stroke-width="2"/>
 <circle cx="85.2" cy="102.6" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-03 22:00: $1,899 at Mwave</title></circle>
 <circle cx="105.2" cy="116.1" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-04 20:48: $1,799 at Mwave Australia</title></circle>
 <circle cx="119.4" cy="116.1" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-05 13:02: $1,799 at Mwave Australia</title></circle>
@@ -87,5 +87,6 @@
 <circle cx="656.8" cy="90.4" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-31 03:15: $1,990 at CCPU Computers</title></circle>
 <circle cx="664.4" cy="90.4" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-31 11:54: $1,990 at CCPU Computers</title></circle>
 <circle cx="678.0" cy="90.4" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2027-01-01 03:29: $1,990 at CCPU Computers</title></circle>
+<circle cx="685.6" cy="116.1" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2027-01-01 12:05: $1,799 at Mwave Australia</title></circle>
 <path d="M559.5 96.6 l6 6 l-6 6 l-6 -6 z" fill="#c2410c" stroke="#ffffff" stroke-width="1"><title>OzBargain 2026-12-26: $1,899 - Palit GeForce RTX 5070 Ti GamingPro-S 16GB GDDR7 Graphics Card $1,899 + Free Shipping @ Shopping Express (expired)</title></path>
 </svg>

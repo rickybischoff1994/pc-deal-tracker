@@ -38,7 +38,7 @@
 <line x1="66" y1="62" x2="66" y2="224" stroke="#1f2328"/>
 <line x1="66" y1="194.3" x2="696" y2="194.3" stroke="#cf222e" stroke-width="1.5" stroke-dasharray="6 4"/>
 <text x="72" y="189.3" font-size="11" font-weight="700" text-anchor="start" fill="#cf222e" stroke="#ffffff" stroke-width="3" paint-order="stroke">Target $4,200</text>
-<polyline points="85.2,102.4 105.2,89.0 119.4,89.0 132.8,89.0 140.1,89.0 153.7,89.0 161.3,89.0 179.1,89.0 198.6,89.0 206.1,89.0 222.0,89.0 245.3,89.0 266.2,89.0 286.1,89.0 306.9,89.0 332.9,89.0 351.7,95.8 364.9,95.8 370.4,95.8 382.8,95.8 390.6,95.8 403.7,95.8 411.5,95.8 424.0,95.8 431.7,95.8 445.3,95.8 453.3,95.8 469.7,95.8 476.2,95.8 488.8,95.8 496.3,95.8 509.5,95.8 517.4,95.8 530.5,95.8 538.3,95.8 551.5,95.8 559.3,95.8 571.6,95.8 579.6,95.8 593.3,95.8 601.2,95.8 617.5,95.8 624.2,95.8 636.1,95.8 643.7,95.8 656.8,95.8 664.4,95.8 678.0,95.8" fill="none" stroke="#0969da" stroke-width="2"/>
+<polyline points="85.2,102.4 105.2,89.0 119.4,89.0 132.8,89.0 140.1,89.0 153.7,89.0 161.3,89.0 179.1,89.0 198.6,89.0 206.1,89.0 222.0,89.0 245.3,89.0 266.2,89.0 286.1,89.0 306.9,89.0 332.9,89.0 351.7,95.8 364.9,95.8 370.4,95.8 382.8,95.8 390.6,95.8 403.7,95.8 411.5,95.8 424.0,95.8 431.7,95.8 445.3,95.8 453.3,95.8 469.7,95.8 476.2,95.8 488.8,95.8 496.3,95.8 509.5,95.8 517.4,95.8 530.5,95.8 538.3,95.8 551.5,95.8 559.3,95.8 571.6,95.8 579.6,95.8 593.3,95.8 601.2,95.8 617.5,95.8 624.2,95.8 636.1,95.8 643.7,95.8 656.8,95.8 664.4,95.8 678.0,95.8 685.6,143.0" fill="none" stroke="#0969da" stroke-width="2"/>
 <circle cx="85.2" cy="102.4" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-03 22:00: $11,006 at D&amp;D Computer Technology</title></circle>
 <circle cx="105.2" cy="89.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-04 20:48: $11,999 at Scorptec</title></circle>
 <circle cx="119.4" cy="89.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-05 13:02: $11,999 at PC Case Gear</title></circle>
@@ -87,4 +87,5 @@
 <circle cx="656.8" cy="95.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-31 03:15: $11,499 at PC Case Gear</title></circle>
 <circle cx="664.4" cy="95.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2026-12-31 11:54: $11,499 at PC Case Gear</title></circle>
 <circle cx="678.0" cy="95.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2027-01-01 03:29: $11,499 at PC Case Gear</title></circle>
+<circle cx="685.6" cy="143.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="1"><title>Our check 2027-01-01 12:05: $7,999 at PCDIY</title></circle>
 </svg>
